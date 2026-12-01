@@ -6,7 +6,16 @@
     <description>Recent content in 9.x on PrestaShop Developers&#39; blog</description>
     <generator>Hugo -- gohugo.io</generator>
   <language>en-us</language>
-      <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0100</lastBuildDate><atom:link href="https://build.prestashop-project.org/tag/9.x/feed.xml" rel="self" type="application/rss+xml" />
+      <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0100</lastBuildDate><atom:link href="https://build.prestashop-project.org/tag/9.x/feed.xml" rel="self" type="application/rss+xml" />
+        <item>
+          <title>Plug the PrestaShop developer documentation into your AI assistant</title>
+          <link>https://build.prestashop-project.org/news/2026/devdocs-mcp-server/</link>
+          <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+            
+          <guid>https://build.prestashop-project.org/news/2026/devdocs-mcp-server/</guid>
+          <description>You ask your AI assistant which hook to use to push new orders to a CRM. The answer comes back quickly and confidently, with a code sample that would have worked fine on PrestaShop 1.7. On PrestaShop 9, running on Symfony 6.4 and PHP 8.1+, part of it is outdated and part of it is simply made up. The assistant did not lie on purpose: it answered from memory, and its memory is a blend of a decade of tutorials, forum threads, and documentation for versions that are no longer supported.</description>
+        </item>
+      
         <item>
           <title>Security hygiene for your PrestaShop store: a practical checklist</title>
           <link>https://build.prestashop-project.org/news/2026/security-hygiene-for-prestashop-stores/</link>
@@ -131,15 +140,6 @@
             
           <guid>https://build.prestashop-project.org/news/2025/prestashop-9-1-feature-freeze/</guid>
           <description>As of December 12th, 2025, PrestaShop version 9.1 has entered the feature freeze phase. Learn more about the feature freeze, the next steps, and what’s coming in PrestaShop 9.1.</description>
-        </item>
-      
-        <item>
-          <title>PrestaShop 9.0.2 is available</title>
-          <link>https://build.prestashop-project.org/news/2025/prestashop-9-0-2-maintenance-release/</link>
-          <pubDate>Wed, 10 Dec 2025 00:00:00 +0100</pubDate>
-            
-          <guid>https://build.prestashop-project.org/news/2025/prestashop-9-0-2-maintenance-release/</guid>
-          <description>PrestaShop 9.0.2 is now available! This second patch version represents yet another step in making PrestaShop 9 more reliable. It focuses on fixing some reported issues to provide a more stable and seamless experience for merchants and developers.</description>
         </item>
       
   </channel>

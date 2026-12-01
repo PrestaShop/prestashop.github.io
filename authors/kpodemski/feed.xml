@@ -6,7 +6,16 @@
     <description>Recent content in Kpodemski on PrestaShop Developers&#39; blog</description>
     <generator>Hugo -- gohugo.io</generator>
   <language>en-us</language>
-      <lastBuildDate>Wed, 21 Oct 2026 00:00:00 +0200</lastBuildDate><atom:link href="https://build.prestashop-project.org/authors/kpodemski/feed.xml" rel="self" type="application/rss+xml" />
+      <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0100</lastBuildDate><atom:link href="https://build.prestashop-project.org/authors/kpodemski/feed.xml" rel="self" type="application/rss+xml" />
+        <item>
+          <title>Plug the PrestaShop developer documentation into your AI assistant</title>
+          <link>https://build.prestashop-project.org/news/2026/devdocs-mcp-server/</link>
+          <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+            
+          <guid>https://build.prestashop-project.org/news/2026/devdocs-mcp-server/</guid>
+          <description>You ask your AI assistant which hook to use to push new orders to a CRM. The answer comes back quickly and confidently, with a code sample that would have worked fine on PrestaShop 1.7. On PrestaShop 9, running on Symfony 6.4 and PHP 8.1+, part of it is outdated and part of it is simply made up. The assistant did not lie on purpose: it answered from memory, and its memory is a blend of a decade of tutorials, forum threads, and documentation for versions that are no longer supported.</description>
+        </item>
+      
         <item>
           <title>Critical PHP security updates: what PrestaShop users need to know</title>
           <link>https://build.prestashop-project.org/news/2026/php-security-updates-october-2026/</link>
@@ -131,15 +140,6 @@
             
           <guid>https://build.prestashop-project.org/news/2026/core-monthly-2026-01-01-2026-01-31/</guid>
           <description>We welcomed 2026 with a lot of exciting news and progress across the PrestaShop ecosystem. Read on for a recap of the biggest highlights from January, including the release of PrestaShop 9.1 Beta, deep dives into the new multi-carrier and discounts features, and the first videos from our Developer Conference 2025.</description>
-        </item>
-      
-        <item>
-          <title>PrestaShop 2025: Year in Review</title>
-          <link>https://build.prestashop-project.org/news/2025/prestashop-year-in-review-2025/</link>
-          <pubDate>Wed, 31 Dec 2025 00:00:00 +0100</pubDate>
-            
-          <guid>https://build.prestashop-project.org/news/2025/prestashop-year-in-review-2025/</guid>
-          <description>As 2025 comes to a close, it’s time to reflect on an incredible year for the PrestaShop project. From the highly anticipated release of PrestaShop 9 to the vibrant gatherings at FOP Days and the Developer Conference, this year has been defined by innovation, collaboration, and the unwavering dedication of our community.</description>
         </item>
       
   </channel>

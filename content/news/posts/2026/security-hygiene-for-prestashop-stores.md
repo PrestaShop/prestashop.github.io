@@ -5,8 +5,8 @@ subtitle: "WAF, Back Office lockdown, 2FA, database isolation, and why you can s
 date: 2026-11-24
 authors: [ marsaldev ]
 icon: icon-shield
-opengraph_image: /assets/images/theme/banner-security.jpg
-twitter_image: /assets/images/theme/banner-security.jpg
+opengraph_image: /assets/images/2026/11/security-hygiene-for-prestashop-stores.jpg
+twitter_image: /assets/images/2026/11/security-hygiene-for-prestashop-stores.jpg
 tags:
  - security
  - tutorial

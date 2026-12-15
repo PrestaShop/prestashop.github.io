@@ -6,7 +6,16 @@
     <description>Recent content in News on PrestaShop Developers&#39; blog</description>
     <generator>Hugo -- gohugo.io</generator>
   <language>en-us</language>
-      <lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0100</lastBuildDate><atom:link href="https://build.prestashop-project.org/tag/news/feed.xml" rel="self" type="application/rss+xml" />
+      <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0100</lastBuildDate><atom:link href="https://build.prestashop-project.org/tag/news/feed.xml" rel="self" type="application/rss+xml" />
+        <item>
+          <title>Upcoming PrestaShop 9.2.2 patch with one critical security fix</title>
+          <link>https://build.prestashop-project.org/news/2026/prestashop-9-2-2-upcoming-security-release/</link>
+          <pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
+            
+          <guid>https://build.prestashop-project.org/news/2026/prestashop-9-2-2-upcoming-security-release/</guid>
+          <description>This week, on Thursday 17 December 2026, we will release PrestaShop 9.2.2. Alongside the regular bug fixes and improvements of a maintenance release, it includes one critical security fix. We are announcing it a few days in advance so you can plan the update of your shops.</description>
+        </item>
+      
         <item>
           <title>PS Summit 2026: the first PrestaShop Community Awards</title>
           <link>https://build.prestashop-project.org/news/2026/ps-summit-2026-prestashop-community-awards/</link>
@@ -131,15 +140,6 @@
             
           <guid>https://build.prestashop-project.org/news/2026/prestashop-9-1-rc1/</guid>
           <description>The first Release Candidate of PrestaShop 9.1 is now available for testing. This is the last major milestone before the stable release, and your feedback is what determines whether 9.1 ships on schedule and in great shape.</description>
-        </item>
-      
-        <item>
-          <title>Cleaning up old branches: a routine maintenance for a healthier repository</title>
-          <link>https://build.prestashop-project.org/news/2026/cleaning-old-branches/</link>
-          <pubDate>Tue, 10 Feb 2026 00:00:00 +0100</pubDate>
-            
-          <guid>https://build.prestashop-project.org/news/2026/cleaning-old-branches/</guid>
-          <description>Keeping the PrestaShop repository tidy is part of routine maintenance. In January 2026, we are cleaning up a few stale branches from our main repository that are no longer used for releases or active development.</description>
         </item>
       
   </channel>

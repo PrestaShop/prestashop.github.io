@@ -1,5 +1,6 @@
 ---
 layout: post
+aliases: ["/news/2026/prestashop-9-2-2-upcoming-security-release/"]
 title:  "Upcoming PrestaShop 9.2.2 patch with one critical security fix"
 subtitle: "PrestaShop 9.2.2 ships this Thursday, 17 December, with a critical security fix. Plan your update now."
 date: 2026-12-15

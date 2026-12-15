@@ -2,7 +2,7 @@
 layout: post
 title:  "Upcoming PrestaShop 9.2.2 patch with one critical security fix"
 subtitle: "PrestaShop 9.2.2 ships this Thursday, 17 December, with a critical security fix. Plan your update now."
-date: 2026-12-14
+date: 2026-12-15
 authors: [ PrestaShop ]
 icon: icon-shield
 image: /assets/images/2026/12/9.2.2_1534x434.png

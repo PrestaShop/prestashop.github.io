@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <title>PrestaShop 9.2.2 is available</title>
+    <link href="/style.css?1797507303" rel="stylesheet">
+
+    <link rel="shortcut icon" type="image/png" href="/favicon.ico" />
+
+    <meta name="viewport" content="width=device-width initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    
+<meta property="og:title" content="PrestaShop 9.2.2 is available" />
+<meta property="og:description" content="PrestaShop 9.2.2 is now available. This is the first regular maintenance release for the 9.2 branch, and it includes one critical security fix, announced earlier this week. It also brings nearly two hundred merged pull requests: bug fixes, performance improvements and updated dependencies, several of which fix published security advisories. Updating as soon as possible is strongly recommended." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://build.prestashop-project.org/news/2026/prestashop-9-2-2-maintenance-release/" />
+    <meta property="og:image" content="https://build.prestashop-project.org//assets/images/2026/12/9.2.2_1200x728.png"/>
+    <meta property="article:section" content="news" />
+    <meta property="article:published_time" content="2026-12-17T00:00:00+01:00" />
+    <meta property="article:modified_time" content="2026-12-17T00:00:00+01:00" />
+
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:image" content="https://build.prestashop-project.org//assets/images/2026/12/9.2.2_1024x512.png">
+<meta name="twitter:title" content="PrestaShop 9.2.2 is available"/>
+<meta name="twitter:description" content="One critical security fix, faster pages, a more resilient core and nearly two hundred community-driven improvements for the 9.2 branch."/>
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KF9S835S');</script>
+
+    
+</head>
+
+
+  <body>
+  
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KF9S835S" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  
+  
+  <header class="site-header">
+
+  <div class="container">
+    <div class="row clearfix">
+
+      <button class="menu-button" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+        <svg class="icon-hamburger" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+      </button>
+
+      <div id="logo" class="">
+        
+        <a href="https://build.prestashop-project.org/">
+          <img src="/assets/images/theme/2024-logo.svg" alt="PrestaShop Developers&#39; blog Logo">
+        </a>
+      </div>
+
+      <div id="navigation" class="">
+        <div class="mobile-nav-panels">
+          <div class="mobile-nav-panel mobile-nav-main">
+            <nav>
+  <ul id="main-navigation" class="nav navbar-nav navbar-collapse">
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Start Developing <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Developer
+            Documentation <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a>
+        </li>
+        <li><a href="https://github.com/PrestaShop/PrestaShop/releases" target="_blank" rel="noopener noreferrer">Download sources <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="/tools">Useful Tools</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Stay Updated <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="/tag/releases/">Latest Releases</a></li>
+        <li><a href="/tag/9.0/">PrestaShop 9.x</a></li>
+        <li><a href="/tag/8.2/">PrestaShop 8.x</a></li>
+        <li><a href="/tag/live-update/">Live Updates</a></li>
+        <li><a href="/tag/core-monthly/">Core Monthly</a></li>
+        <li><a href="https://www.youtube.com/@prestashopproject" target="_blank" rel="noopener noreferrer">YouTube
+            Channel <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="/tag/event/">Events</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Community <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="https://www.prestashop-project.org/slack/" target="_blank" rel="noopener noreferrer">Join Slack
+            Community
+            <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="/howtos/misc/contribute-to-prestashop/">Contributor's Guide</a></li>
+        <li><a href="https://github.com/PrestaShop/PrestaShop/discussions" target="_blank"
+            rel="noopener noreferrer">GitHub Discussions <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span
+              class="sr-only"> (external link)</span></a></li>
+        <li><a href="http://contributors.prestashop-project.org/">Top Contributors
+            <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="http://translators.prestashop.com/">Top Translators <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span
+              class="sr-only"> (external link)</span></a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Contact <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li>
+          <a href="https://www.prestashop-project.org/support" target="_blank" rel="noopener noreferrer">
+            Support <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/PrestaShop/PrestaShop/discussions" target="_blank"
+            rel="noopener noreferrer">GitHub
+            Discussions <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span>
+          </a>
+        </li>
+        <li>
+          <a href="/contact/">
+            Contact us
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li class="">
+      <a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Docs
+        <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a>
+    </li>
+  </ul>
+</nav>
+          </div>
+
+          <div class="mobile-nav-panel mobile-nav-submenu" aria-hidden="true">
+            <button type="button" class="mobile-nav-back" aria-label="Back">Back</button>
+            <div class="mobile-nav-submenu-title" aria-hidden="true"></div>
+            <ul class="mobile-nav-submenu-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="search-icon-wrapper">
+        <button id="search-toggle" aria-label="Search">
+          <i class="icon icon-magnifying-glass"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</header>
+
+<div id="search-overlay" class="search-overlay">
+  <div class="search-overlay-content">
+    <div class="search-overlay-header">
+      <i class="icon icon-magnifying-glass search-overlay-icon" aria-hidden="true"></i>
+
+      <div id="algolia-container">
+        <div class="aa-input-container" id="aa-input-container">
+          <input type="search" id="aa-search-input" class="aa-input-search form-control" placeholder="Search..." name="search" autocomplete="off" />
+        </div>
+      </div>
+
+      <button id="search-close" class="search-close" aria-label="Close search">×</button>
+    </div>
+  </div>
+</div>
+
+
+    <div class="page-content">
+      <div class="container">
+        
+  <div class="post">
+
+      <div class="row">
+        <div class="col-sm-12">
+
+          <header class="post-header">
+            <h1 class="page-title">PrestaShop 9.2.2 is available</h1>
+              
+                <h3 class="post-subtitle">One critical security fix, faster pages, a more resilient core and nearly two hundred community-driven improvements for the 9.2 branch.</h3>
+              
+          </header>
+
+        </div>
+      </div>
+
+
+      <div class="row">
+        <div id="post-sidebar" class="col-md-2">
+
+          <aside class="author">
+              <div class="author-avatar clearfix">
+  
+  
+      <a href="https://build.prestashop-project.org/authors/prestashop/">
+        <img class="img-circle" src="/assets/images/authors/prestashop-team.png" alt="PrestaShop team's picture">
+      </a>
+  
+</div>
+
+<div class="aside-meta">Written by</div>
+<div class="author-name">
+  
+    <div class="author-item">
+      <div class="author-display-name">
+        <a href="https://build.prestashop-project.org/authors/prestashop/">PrestaShop team</a>
+      </div>
+        
+    </div>
+  
+</div>
+
+          </aside>
+
+          <aside class="post-meta-sidebar">
+              <div class="aside-meta">Published</div>
+<p class="publish-date">
+    Dec 17, 2026
+</p>
+
+          </aside>
+
+          <aside class="share-buttons">
+              <div class="aside-meta">Share this</div>
+
+<a href="https://x.com/intent/post?text=PrestaShop&#43;9.2.2&#43;is&#43;available&amp;url=https%3A%2F%2Fbuild.prestashop-project.org%2Fnews%2F2026%2Fprestashop-9-2-2-maintenance-release%2F&amp;via=&amp;related=" rel="nofollow" target="_blank" title="Share on X">
+    <svg class="icon-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M6 6L18 18M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+</a>
+
+<a href="https://facebook.com/sharer.php?u=https%3A%2F%2Fbuild.prestashop-project.org%2Fnews%2F2026%2Fprestashop-9-2-2-maintenance-release%2F" rel="nofollow" target="_blank" title="Share on Facebook">
+    <i class="icon-facebook-alt"></i>
+</a>
+
+          </aside>
+
+        </div>
+
+        <div class="col-md-10">
+
+          <article class="post-content">
+
+              <p>PrestaShop 9.2.2 is now available. This is the first regular maintenance release for the 9.2 branch, and it includes <strong>one critical security fix</strong>, <a href="/news/2026/prestashop-9-2-2-upcoming-security-release/">announced earlier this week</a>. It also brings nearly two hundred merged pull requests: bug fixes, performance improvements and updated dependencies, several of which fix published security advisories. Updating as soon as possible is strongly recommended.</p>
+<p><img src="/assets/images/2026/12/9.2.2_1534x434.png" alt="PrestaShop 9.2.2 is available!"></p>
+<h2 id="security-fixes">Security fixes</h2>
+<ul>
+<li><strong>Symfony profiler reachable without authentication in debug mode, exposing the shop files and secrets</strong> (Severity: Critical 9.8/10, CWE-306, CWE-489)
+<ul>
+<li>Identifier: <a href="https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-cw6r-fp2q-93mx">GHSA-cw6r-fp2q-93mx</a></li>
+<li><strong>Affects only shops with debug mode enabled</strong>, on every PrestaShop 9 version before 9.2.2.</li>
+<li>When debug mode is enabled, the Symfony profiler and web debug toolbar of the back office (<code>&lt;admin-folder&gt;/_profiler</code>, <code>&lt;admin-folder&gt;/_wdt</code>) and of the Admin API (<code>/admin-api/_profiler</code>, <code>/admin-api/_wdt</code>) could be reached without any authentication. An anonymous visitor could read the files of the shop through the profiler, including <code>app/config/parameters.php</code> (database credentials and the secrets used to sign cookies and Admin API tokens), and the stored request profiles, such as the credentials sent by Admin API clients. With these secrets, an attacker can get Admin API access and, by uploading a module, run code on the server.</li>
+<li>In 9.2.2, the profiler and the debug toolbar of the back office require a logged-in employee again, and those of the Admin API are blocked, unless you disable <strong>Force security in debug mode</strong> under <strong>Advanced Parameters &gt; Admin API</strong>.</li>
+</ul>
+</li>
+</ul>
+<p>Debug mode is a development tool. It exposes internal errors, configuration details and debugging tools that are not designed to be reachable from the internet, and that attackers can use to access sensitive data or take control of your shop. Never enable it on a production shop, not even for a few minutes: automated scanners can detect it almost immediately. To investigate an issue, use a copy of your shop in a staging or local environment, or check your server error logs. If you have no other option, restrict debug mode with the debug cookie setting so that it is only active for you.</p>
+
+
+
+<div class="alert alert-warning"><h4>Was debug mode enabled on your public shop?
+    </h4><p>If your shop has ever run in debug mode while reachable from the internet, consider it exposed, even if your logs show nothing suspicious. After updating:</p>
+<ol>
+<li>rotate the secrets of <code>app/config/parameters.php</code> first (database password, <code>cookie_key</code>, <code>new_cookie_key</code>, <code>secret</code>, <code>api_private_key</code> and <code>api_public_key</code>), as explained below: this also invalidates the Admin API tokens already issued;</li>
+<li>regenerate the secret of each Admin API client, delete the clients you do not know and check the scopes of the others;</li>
+<li>generate a new key for each webservice access and delete the ones you do not know;</li>
+<li>review the installed modules and the employee accounts;</li>
+<li>change the API keys of the third-party services configured in your modules (payment, shipping, etc.), which are stored in the database.</li>
+</ol>
+</div>
+
+<h3 id="how-to-rotate-the-secrets-of-parametersphp">How to rotate the secrets of <code>parameters.php</code></h3>
+<p>These secrets are generated when PrestaShop is installed, and the back office has no option to change them: you need to edit <code>app/config/parameters.php</code> by hand, with SSH access to the server. Make a backup of the file first.</p>
+<ol>
+<li>
+<p>Change the password of the database user on your database server or in your hosting panel, then write the new password in <code>database_password</code>.</p>
+</li>
+<li>
+<p>Generate the new values from the root folder of your shop:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># secret and cookie_key: run it twice, one value for each</span>
+</span></span><span class="line"><span class="cl"><span class="nv">LC_ALL</span><span class="o">=</span>C tr -dc <span class="s1">&#39;A-Za-z0-9&#39;</span> &lt; /dev/urandom <span class="p">|</span> head -c 64<span class="p">;</span> <span class="nb">echo</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># new_cookie_key</span>
+</span></span><span class="line"><span class="cl">php -r <span class="s1">&#39;require &#34;vendor/autoload.php&#34;; echo Defuse\Crypto\Key::createNewRandomKey()-&gt;saveToAsciiSafeString(), PHP_EOL;&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># api_private_key and api_public_key</span>
+</span></span><span class="line"><span class="cl">openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -out api_private_key.pem
+</span></span><span class="line"><span class="cl">openssl pkey -in api_private_key.pem -pubout -out api_public_key.pem
+</span></span></code></pre></div></li>
+<li>
+<p>Replace the values in <code>parameters.php</code>. For <code>api_private_key</code> and <code>api_public_key</code>, paste the whole content of each <code>.pem</code> file, including the <code>-----BEGIN</code> and <code>-----END</code> lines, then delete the two <code>.pem</code> files from the server.</p>
+</li>
+<li>
+<p>Clear the cache by deleting the <code>var/cache/prod</code> and <code>var/cache/dev</code> folders.</p>
+</li>
+</ol>
+<p>These are the same kinds of values that the installer generates. Once the new secrets are in place:</p>
+<ul>
+<li>everyone is logged out: customers, employees, and the Admin API tokens already issued stop working;</li>
+<li>links with a security token that were already sent by email, such as abandoned cart links, stop working;</li>
+<li>passwords keep working, because PrestaShop 1.7 and later store them with bcrypt. Only the passwords still in the MD5 format of PrestaShop 1.6, for accounts that have not logged in since the shop was upgraded, depend on <code>cookie_key</code>: those customers and employees need to reset their password.</li>
+</ul>
+<h3 id="updated-dependencies">Updated dependencies</h3>
+<p>PrestaShop 9.2.2 also updates several third-party libraries to versions that fix published security advisories. Some of these advisories are old, but they were only reported recently, after Packagist improved its advisory scan.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Package</th>
+          <th>Version</th>
+          <th>Advisories fixed</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>smarty/smarty</code></td>
+          <td>4.5.7 → 4.6.1</td>
+          <td>4: PHP code injected into cache files (2, high), XSS in <code>{html_options}</code> and <code>{html_select_*}</code>, SSRF in <code>{html_image}</code></td>
+      </tr>
+      <tr>
+          <td><code>twig/twig</code></td>
+          <td>3.27.1 → 3.31.1</td>
+          <td>8: sandbox bypasses, one missing autoescape</td>
+      </tr>
+      <tr>
+          <td><code>symfony/http-client</code></td>
+          <td>6.4.50 → 6.4.51</td>
+          <td>4: credentials sent to other origins on redirect, proxy header injection, ignored default options</td>
+      </tr>
+      <tr>
+          <td><code>symfony/routing</code></td>
+          <td>6.4.50 → 6.4.51</td>
+          <td>2: URLs generated to another host</td>
+      </tr>
+      <tr>
+          <td><code>symfony/serializer</code></td>
+          <td>6.4.50 → 6.4.52</td>
+          <td>2: <code>CsvEncoder</code> crash, <code>#[Ignore]</code> bypass</td>
+      </tr>
+      <tr>
+          <td><code>symfony/http-kernel</code></td>
+          <td>6.4.50 → 6.4.52</td>
+          <td>1: forwarded headers changing <code>asset()</code> and <code>absolute_url()</code></td>
+      </tr>
+      <tr>
+          <td><code>symfony/security-core</code></td>
+          <td>6.4.50 → 6.4.52</td>
+          <td>1: <code>access_control</code> unanimous strategy regression</td>
+      </tr>
+      <tr>
+          <td><code>symfony/security-http</code></td>
+          <td>6.4.50 → 6.4.51</td>
+          <td>1: login redirect to another host</td>
+      </tr>
+      <tr>
+          <td><code>symfony/framework-bundle</code></td>
+          <td>6.4.49 → 6.4.51</td>
+          <td>1: <code>//</code> redirect to another host</td>
+      </tr>
+      <tr>
+          <td><code>symfony/doctrine-bridge</code></td>
+          <td>6.4.49 → 6.4.51</td>
+          <td>1: remember-me token reused after logout</td>
+      </tr>
+      <tr>
+          <td><code>symfony/expression-language</code></td>
+          <td>6.4.48 → 6.4.51</td>
+          <td>1: denial of service through nested ternaries</td>
+      </tr>
+      <tr>
+          <td><code>symfony/ux-icons</code></td>
+          <td>2.36.1 → 2.36.3</td>
+          <td>4: XSS</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="cant-update-right-away">Can&rsquo;t update right away?</h2>
+<p>Updating to PrestaShop 9.2.2 is the recommended fix. If you need a few more days, apply <strong>at least one</strong> of the following measures in the meantime. They only protect against this vulnerability: plan the update anyway.</p>
+<h3 id="disable-debug-mode">Disable debug mode</h3>
+<p>The vulnerability only exists when debug mode is enabled, so turning it off removes the exposure entirely. Go to <strong>Advanced Parameters &gt; Performance</strong> and set <strong>Debug mode</strong> to <strong>No</strong>, or set <code>_PS_MODE_DEV_</code> to <code>false</code> in <code>config/defines.inc.php</code> (or in <code>config/defines_custom.inc.php</code> if your shop uses one).</p>
+<p>Debug mode should never be enabled on a public shop. When you need it, always add another layer of protection: work on a staging or test copy of the shop, or protect the whole site with HTTP Basic Authentication while you debug. Our <a href="/news/2026/security-hygiene-for-prestashop-stores/">security hygiene checklist</a> explains how to set up both.</p>
+<p>If you really need debug mode on a public shop, limit it to yourself with the <strong>debug cookie</strong>. Under <strong>Advanced Parameters &gt; Performance</strong>, set <strong>Debug mode</strong> to <strong>Yes</strong> and fill in <strong>Debug cookie name</strong> and a long, random <strong>Debug cookie value</strong>, then add the same cookie in your browser. Debug mode, and with it the profiler, is then only enabled for the requests that send this cookie: every other visitor, and every attacker who does not know the value, gets the shop in production mode. Keep the value secret, and turn debug mode off as soon as you are done.</p>
+<h3 id="block-the-profiler-urls-on-your-web-server">Block the profiler URLs on your web server</h3>
+<p>Block every request to the Symfony profiler (<code>/_profiler</code>) and debug toolbar (<code>/_wdt</code>) paths. These rules also block them in your own development environment, so only apply them to public shops.</p>
+<p><strong>Apache</strong> (2.4): add these lines at the top of the <code>.htaccess</code> file at the root of your shop, <strong>before</strong> the <code># ~~start~~</code> line, so that PrestaShop does not remove them when it regenerates the file:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-apache" data-lang="apache"><span class="line"><span class="cl"><span class="nt">&lt;If</span> <span class="s">&#34;%{REQUEST_URI} =~ m#/_(profiler|wdt)(/|$)#i&#34;</span><span class="nt">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">Require</span> <span class="k">all</span> denied
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;/If&gt;</span>
+</span></span></code></pre></div><p>Do not use a <code>RewriteRule</code> here: the admin folder and the <code>admin-api</code> folder have their own <code>.htaccess</code> with their own rewrite rules, so the rewrite rules of the root <code>.htaccess</code> do not apply to them. The <code>Require</code> rule above does.</p>
+<p><strong>Nginx</strong>: add this block to the <code>server</code> block of your shop, <strong>before</strong> any other <code>location ~</code> block (Nginx uses the first regular expression that matches), then reload Nginx:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-nginx" data-lang="nginx"><span class="line"><span class="cl"><span class="k">location</span> <span class="p">~</span><span class="sr">*</span> <span class="s">/_(profiler|wdt)(/|</span>$<span class="s">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kn">return</span> <span class="mi">403</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>To check the rule, open <code>https://your-shop.com/admin-api/_profiler</code> and <code>https://your-shop.com/&lt;your-admin-folder&gt;/_profiler</code> in your browser: both should return a <strong>403 Forbidden</strong> error.</p>
+<h3 id="create-a-cloudflare-rule">Create a Cloudflare rule</h3>
+<p>If your shop is behind Cloudflare, you can block these requests before they reach your server. In the Cloudflare dashboard, open your domain, go to the WAF <strong>custom rules</strong>, and create a rule with the following expression and the <strong>Block</strong> action:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">(http.request.uri.path contains &#34;/_profiler&#34;) or (http.request.uri.path contains &#34;/_wdt&#34;)
+</span></span></code></pre></div><p>Custom rules are available on every Cloudflare plan, including the free one.</p>
+<h3 id="apply-the-fix-manually">Apply the fix manually</h3>
+<p>If you are comfortable editing the files of your shop, you can apply the fix of 9.2.2 without updating. It is available in <a href="https://github.com/PrestaShop/PrestaShop/commit/88392546f0668c1c0100cc300ea1ec0085a617a4">this commit</a>. Make a backup of your files, then apply the changes of the six files outside of the <code>tests</code> folder:</p>
+<ul>
+<li><code>app/config/admin/security.yml</code> and <code>app/config/admin/services.yml</code>, plus a new <code>src/PrestaShopBundle/EventListener/Admin/DebugToolbarListener.php</code>, for the back office;</li>
+<li><code>app/config/admin-api/services.yml</code> and <code>src/PrestaShopBundle/EventListener/API/SSLMiddlewareListener.php</code>, for the Admin API;</li>
+<li><code>src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ConfigurationType.php</code>, for the help text of <strong>Force security in debug mode</strong>.</li>
+</ul>
+<p>Then clear the cache by deleting the <code>var/cache/prod</code> and <code>var/cache/dev</code> folders.</p>
+<p>The commit is made for PrestaShop 9.2.x and may need adjustments on 9.0 and 9.1: on those versions, use the other measures above until you update. These changes are part of 9.2.2, so the update keeps them.</p>
+
+
+
+<div class="alert alert-info"><h4>Good practice: disable the Admin API if you do not use it
+    </h4>You can turn it off under <strong>Advanced Parameters &gt; Admin API</strong>. It reduces what your shop exposes, but it does <strong>not</strong> protect against this vulnerability, which also affects the back office.
+</div>
+
+<h2 id="what-else-is-in-922">What else is in 9.2.2?</h2>
+<p>PrestaShop 9.2.2 is the result of nearly two hundred merged pull requests from 42 contributors, fourteen of them contributing to the core for the first time. There are no breaking changes, which makes it a safe and recommended update for every shop running 9.2.</p>
+<h3 id="faster-pages">Faster pages</h3>
+<ul>
+<li>The <code>.htaccess</code> generated with <strong>Apache optimization</strong> enabled now <a href="https://github.com/PrestaShop/PrestaShop/pull/43362">also compresses JSON, XML and other text responses</a>. Front office Ajax calls (faceted search, cart and product refresh), back office JSON responses and the webservice now travel compressed: a filtered category listing goes from about 620 KB to 20 KB. Save the Performance page once after updating to regenerate the file.</li>
+<li>Database translations are now <a href="https://github.com/PrestaShop/PrestaShop/pull/43174">merged once per catalogue build</a>, and the customization data of a cart is <a href="https://github.com/PrestaShop/PrestaShop/pull/43437">read once for its products without customization</a>.</li>
+<li>A new <strong>Display back-office KPIs</strong> switch under <strong>Shop Parameters &gt; General</strong> <a href="https://github.com/PrestaShop/PrestaShop/pull/43329">lets you turn off the KPI rows</a> of the Orders, Shopping Carts, Categories, Customers, Customer Service and Translations pages, along with their automatic requests. It is enabled by default. The <a href="https://github.com/PrestaShop/PrestaShop/pull/41474">KPI cache of the orders and carts lists</a> is also used properly again.</li>
+</ul>
+<h3 id="a-more-resilient-core">A more resilient core</h3>
+<ul>
+<li>A module hook that throws a PHP <code>Error</code> (such as a <code>TypeError</code>) <a href="https://github.com/PrestaShop/PrestaShop/pull/43765">no longer breaks the core page</a> when debug mode is off. The error is now written to <strong>Advanced Parameters &gt; Logs</strong>, once a day, so you can spot the faulty module.</li>
+<li>The <a href="https://github.com/PrestaShop/PrestaShop/pull/43738">only SuperAdmin of a shop can no longer be disabled or given another profile</a> when editing the employee, including through the Admin API.</li>
+<li>The Admin API can now <a href="https://github.com/PrestaShop/PrestaShop/pull/41964">return scalar results of CQRS commands</a>, which lets modules expose commands such as generating an API client secret.</li>
+</ul>
+<h3 id="orders-carts-and-catalog">Orders, carts and catalog</h3>
+<ul>
+<li>Automatic cart rules are <a href="https://github.com/PrestaShop/PrestaShop/pull/43726">checked on the updated cart</a>, and a cart rule whose <a href="https://github.com/PrestaShop/PrestaShop/pull/43642">gift product can no longer be ordered is removed</a>.</li>
+<li>Order totals are <a href="https://github.com/PrestaShop/PrestaShop/pull/42608">kept when a product or a combination is deleted from the catalog</a>, and the carrier of a manual order <a href="https://github.com/PrestaShop/PrestaShop/pull/43657">matches the shipping price</a>.</li>
+<li>The cart share link <a href="https://github.com/PrestaShop/PrestaShop/pull/43664">uses HTTPS on SSL-enabled shops</a>, and a <a href="https://github.com/PrestaShop/PrestaShop/pull/42593">partial refund of products that cost nothing</a> is now possible.</li>
+<li>The weight of customizations is <a href="https://github.com/PrestaShop/PrestaShop/pull/43387">no longer counted twice in orders</a>, and <a href="https://github.com/PrestaShop/PrestaShop/pull/42985">duplicating a shop keeps its payment methods</a>.</li>
+</ul>
+<h3 id="under-the-hood">Under the hood</h3>
+<ul>
+<li>Symfony components are updated to <a href="https://github.com/PrestaShop/PrestaShop/pull/43681"><code>6.4.52</code></a>, Twig to <a href="https://github.com/PrestaShop/PrestaShop/pull/43762"><code>3.31.1</code></a> and Smarty to <code>4.6.1</code> (see <a href="#updated-dependencies">Updated dependencies</a>).</li>
+<li>The Hummingbird theme is <a href="https://github.com/PrestaShop/PrestaShop/pull/43832">updated to 2.1.3</a>.</li>
+<li>Several native modules are updated: <a href="https://github.com/PrestaShop/PrestaShop/pull/43860">ps_apiresources 0.10.1, ps_emailsubscription 3.0.2 and psgdpr 1.4.6</a>, and <a href="https://github.com/PrestaShop/PrestaShop/pull/43842">blockwishlist 4.0.2, ps_contactinfo 4.0.1, ps_socialfollow 3.0.0 and ps_googleanalytics 6.1.0</a>. ps_apiresources 0.10.1 adds Admin API endpoints for customer and employee sessions, image settings, order states, SQL request settings and stores.</li>
+</ul>
+<h2 id="download-prestashop-922">Download PrestaShop 9.2.2</h2>
+<p>You can download the Classic version from the official PrestaShop website. This version includes the PrestaShop SA modules, such as PrestaShop Checkout, PrestaShop Account, PrestaShop Marketplace in the back office, PrestaShop CloudSync, PrestaShop Shipping, PrestaShop Marketing, PrestaShop Socials, PrestaShop Ask AI, PrestaShop MCP Server, and PrestaShop Automation.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p class="text-center">
+  <a href="https://prestashop.com/versions/" class="cta cta--pattern"><span>Download PrestaShop 9.2.2 now!</span></a>
+</p>
+
+
+<h2 id="update-to-prestashop-922">Update to PrestaShop 9.2.2</h2>
+<p>Because this release includes a critical security fix, we recommend applying it on any shop running 9.2.x as soon as possible. Before updating, ensure you create a full backup of your database and files to safeguard your data.</p>
+<p>Updating to the latest version of PrestaShop <code>9.2.x</code> is straightforward with the <a href="https://github.com/PrestaShop/autoupgrade/releases/">Update Assistant</a>. This tool streamlines the update process, ensuring your shop remains current with minimal effort.</p>
+<p>If you encounter any problems during the update that, in your opinion, are not caused by third-party modules or modifications used in your shop, <a href="https://www.prestashop-project.org/get-involved/report-issues/">submit a bug report</a>.</p>
+<h2 id="full-changelog">Full changelog</h2>
+<ul>
+<li>Back Office:
+<ul>
+<li>Improvement:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43801">#43801</a>: Clarify the back-office access denied page (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43762">#43762</a>: Bump twig/twig to 3.31.1 (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43469">#43469</a>: Update new-theme npm dependencies to fix security advisories (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43329">#43329</a>: Add an option to disable back-office KPIs (by <a href="https://github.com/Touxten">@Touxten</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43150">#43150</a>: Clean product_carrier table when carrier is deleted (by <a href="https://github.com/aomaxime">@aomaxime</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43143">#43143</a>: Add width on menu icons to keep better display will loading font (by <a href="https://github.com/tblivet">@tblivet</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43109">#43109</a>: Replace spl_object_hash() with spl_object_id() (by <a href="https://github.com/arshidkv12">@arshidkv12</a>)</li>
+</ul>
+</li>
+<li>Bug fix:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43744">#43744</a>: Write the back office login log with the core logger, not a module one (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43711">#43711</a>: List the order documents of the same second in their creation order (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43698">#43698</a>: Fix shop address on shipment delivery slips without an invoice (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43664">#43664</a>: Fix the cart share link using HTTP on SSL-enabled shops (by <a href="https://github.com/denys202">@denys202</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43663">#43663</a>: Accept &lsquo;0&rsquo; as a shop search term in SearchShops (by <a href="https://github.com/MikeFTV">@MikeFTV</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43657">#43657</a>: Match the manual order carrier to the shipping price (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43644">#43644</a>: Fix: Stop calling unregistered PHP functions in back office Smarty templates (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43636">#43636</a>: Send the shop search term as a query parameter and escape the LIKE wildcards of the shop and attachments searches [OS-270] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43620">#43620</a>: Send the product attachments search phrase as a query parameter [OS-245] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43592">#43592</a>: Validate the length of custom feature values in the product form (by <a href="https://github.com/MaximeBen">@MaximeBen</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43558">#43558</a>: Extra properties: apply row options such as label_tag_name to translatable fields (by <a href="https://github.com/nicohery">@nicohery</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43554">#43554</a>: Encode the search phrase of the back office entity search inputs (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43547">#43547</a>: Fix help sidebar not opening on Aliases page (by <a href="https://github.com/falydev">@falydev</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43527">#43527</a>: Fix multilingual KPI values and expiration handling (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43462">#43462</a>: Resolve relative back urls against the admin folder (by <a href="https://github.com/khushi-git-7">@khushi-git-7</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43440">#43440</a>: Keep the names typed in the BO address form when the customer email is filled [OS-127] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43421">#43421</a>: Stop the legacy bulk action links from navigating to # [OS-161] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43409">#43409</a>: Fix catalog price rule date range validation (end date before start date) (by <a href="https://github.com/Pascal-Devif">@Pascal-Devif</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43382">#43382</a>: Require the mail templates when adding an order state sending e-mails (by <a href="https://github.com/Quetzacoalt91">@Quetzacoalt91</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43311">#43311</a>: Fix: [Multistore] Deleting a product from the edit page removes it from all shops regardless of the selected shop context (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43299">#43299</a>: Allow literal percentages in Back Office translations. (by <a href="https://github.com/SebBareyre">@SebBareyre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43292">#43292</a>: Allow profile names up to 128 characters (by <a href="https://github.com/Nexory">@Nexory</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43264">#43264</a>: Country: refuse deleting the default country, check the zone exists, reset the bulk handler exceptions (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43242">#43242</a>: Correct AdminSecurity controllers permissions for State Controller (by <a href="https://github.com/ChillCode">@ChillCode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43215">#43215</a>: Fix improper route loader used in module tab registration (by <a href="https://github.com/gross-nvs">@gross-nvs</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43204">#43204</a>: Fix: A module whose uninstall() returns false stays installed, but its admin tabs (and with &ldquo;delete files&rdquo; its folder) are removed anyway (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43201">#43201</a>: Keep the combination image thumbnails visible when a stylesheet sets a global img max-width (by <a href="https://github.com/nicohery">@nicohery</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43171">#43171</a>: Keep the creation order of order messages created in the same second (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43159">#43159</a>: Only open the row link when the press started on a clickable cell (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43152">#43152</a>: Fix undefined submit_form_ajax on legacy cart rule pages (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43142">#43142</a>: Fix: strncmp(): Passing null to parameter #1 ($string1) of type string is deprecated (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43118">#43118</a>: Fix page names for product listings in SEO &amp; URLs (by <a href="https://github.com/mateusznarowski">@mateusznarowski</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43114">#43114</a>: Fix: mailThemesUrl is resolved during mail template generation and may keep the old shop domain (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43062">#43062</a>: Always return an array from Filters::getFilters() (by <a href="https://github.com/lucasell95">@lucasell95</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43013">#43013</a>: Fix: SHOP-scoped Extra Property toggle updates shops where the entity is not associated (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43010">#43010</a>: Fix: Extra Property entity CMS is normalized to c_m_s instead of cms_page (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43008">#43008</a>: Fix: Boolean Extra Property toggle on CMS grid displays the JSON response (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42985">#42985</a>: Fix: Shop duplication leaves the new shop with no payment methods (ps_module_carrier is never populated) (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42938">#42938</a>: Match the full name when filtering grids by customer or employee (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42864">#42864</a>: Fix employee login logging in Back Office (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42608">#42608</a>: Keep order totals when a product or a combination was deleted from the catalogue (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42593">#42593</a>: Allow a partial refund of products that cost nothing (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42572">#42572</a>: Allow zero as a valid multilingual value (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42533">#42533</a>: Size TinyMCE editors again when their tab becomes visible (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42501">#42501</a>: Stop a friendly URL ending on a dash when the name ends on a bracket (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42406">#42406</a>: Fix: Carrier price ranges always display EUR symbol regardless of shop&rsquo;s default currency (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42328">#42328</a>: Make the CMS pages back link climb one level instead of jumping to the root (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42326">#42326</a>: Translate the low stock alert email subject (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42316">#42316</a>: Mention on the carrier page that a zone is inactive (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42300">#42300</a>: Stop the back office cart view from attaching automatic cart rules (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42246">#42246</a>: Fix: Shop selector cannot be expanded when creating or editing a Tax rule group (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42219">#42219</a>: Mask session and client secrets in SQL manager results (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42177">#42177</a>: Keep the HTML of legacy admin errors and confirmations (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42164">#42164</a>: Let the raw_purified filter render a null value (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42140">#42140</a>: Prevent disabling multiple selection in MaterialChoiceTableType (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42085">#42085</a>: Use PDF template object returned by hook (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41954">#41954</a>: Reassign per-shop default carrier when a carrier is re-versioned (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41897">#41897</a>: Fix parent ID validation when reordering root-level items (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41872">#41872</a>: Fix bulk combination edit not saving the unit price impact (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41867">#41867</a>: Fix TypeError on tax rules bulk delete when no rule is selected (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41841">#41841</a>: Allow editing a combination whose identifiers are NULL in the database (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41474">#41474</a>: Fix KPI cache bypass in admin orders/carts list (autowire + KpiConfiguration::get) (by <a href="https://github.com/riccardonovelli">@riccardonovelli</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/40893">#40893</a>: Fix: Custom delivery time gets deleted when switching to default (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+</ul>
+</li>
+<li>Refactoring:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43320">#43320</a>: Remove core Modernizr usage (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Front Office:
+<ul>
+<li>New feature:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43832">#43832</a>: Update hummingbird (by <a href="https://github.com/tblivet">@tblivet</a>)</li>
+</ul>
+</li>
+<li>Improvement:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43437">#43437</a>: Read the customization data of a cart once for its products without customization (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43384">#43384</a>: Front-office forms: trim surrounding whitespace from text fields (by <a href="https://github.com/webglobepl">@webglobepl</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43037">#43037</a>: Perf: Use the presented quantities for the out-of-stock label (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+</ul>
+</li>
+<li>Bug fix:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43652">#43652</a>: Fix duplicated query string in the www redirect of Shop::initialize() (by <a href="https://github.com/matthieu-rolland">@matthieu-rolland</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43648">#43648</a>: Ignore non-string ?order= values on product listings (by <a href="https://github.com/Prestaplugins">@Prestaplugins</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43642">#43642</a>: Fix: Remove a cart rule whose gift product can no longer be ordered (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43525">#43525</a>: Fix customer logout redirect to external URLs (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43513">#43513</a>: Use the computed pack stock for the cart line stock quantity (by <a href="https://github.com/axel-paillaud">@axel-paillaud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43471">#43471</a>: Fall back to default product sorting for invalid URL sort orders (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43441">#43441</a>: Fix: JavaScript CCC can generate invalid bundles for regex literals after arrow functions (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43403">#43403</a>: Index joined forms of separator-containing search words (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43389">#43389</a>: Fix: Incorrect OrderCarrier weight when a shipment contains multiple products with improved_shipment enabled (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43387">#43387</a>: Fix: Customization weight impact counted twice in order_detail.product_weight (and order weight) since 9.0.0 (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43348">#43348</a>: Fix: CategoryController::getCategoryToRedirectTo(): int returns null in multistore → fatal TypeError (HTTP 500) instead of 404/redirect (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43226">#43226</a>: Fix: restore original shop context after hook execution (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43203">#43203</a>: Fix: No-picture placeholder never gets WebP/AVIF sources: getNoPictureImage() returns no &lsquo;sources&rsquo; (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43162">#43162</a>: Fix: CartController ajax refresh logs &ldquo;No template found for checkout/_partials/cart-summary-items-subtotal&rdquo; with Hummingbird theme (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43130">#43130</a>: Handle module URLs without a controller (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43100">#43100</a>: Fix: PHP 8.5 deprecation: null array offset in classes/Cart.php lines 1387, 1391, 1397 (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43079">#43079</a>: Initialize context country before automatic cart rules (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43047">#43047</a>: Fix UTF-8 feature values in product structured data (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43042">#43042</a>: Fix product page crash when its brand no longer exists (by <a href="https://github.com/ShaiMagal">@ShaiMagal</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42979">#42979</a>: Fix: Missing input validation in AuthController (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42767">#42767</a>: Do not reuse a memoized session that does not match the requested id (by <a href="https://github.com/Kaikina">@Kaikina</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42349">#42349</a>: Expose generated dimensions for bound thumbnails (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41895">#41895</a>: Scope Store::atLeastOneStoreExists() to the current shop (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41894">#41894</a>: Build CMS links with the target shop&rsquo;s link_rewrite on multishop (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41888">#41888</a>: Check every group of the context customer for catalog access (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41839">#41839</a>: List should honour &lsquo;Display unavailable attributes&rsquo; for the default combination (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Core:
+<ul>
+<li>New feature:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42972">#42972</a>: Update composer for hummingbird v2.1.2 (by <a href="https://github.com/tblivet">@tblivet</a>)</li>
+</ul>
+</li>
+<li>Improvement:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43860">#43860</a>: Update ps_apiresources, ps_emailsubscription and psgdpr (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43842">#43842</a>: Update blockwishlist, ps_contactinfo, ps_socialfollow and ps_googleanalytics (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43681">#43681</a>: Update Symfony components after 6.4.52 release (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43608">#43608</a>: Keep ARIA attributes and hreflang in purified HTML (by <a href="https://github.com/30knees">@30knees</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43495">#43495</a>: Bump version to 9.2.2 (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43457">#43457</a>: Update Symfony components after 6.4.50 release (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43369">#43369</a>: Admin API: error responses and payloads, DELETE bodies and queries, collection write operations, serializer fixes [OS-152] (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43367">#43367</a>: Update Symfony components after 6.4.49 release (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43362">#43362</a>: Perf: Compress JSON, XML and other text responses in generated .htaccess (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43252">#43252</a>: AI context: Admin API routing table, component context, path-scoped rule and endpoint index [OS-51] (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43241">#43241</a>: Update Symfony components after 6.4.48 release (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43237">#43237</a>: Admin API: boolean cast of the query results, paginated list envelope, OpenAPI cleanup, customer group reduction check (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43174">#43174</a>: Perf: Merge database translations once per catalogue build [OS-155] (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43145">#43145</a>: Bump version to 9.2.1 (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43066">#43066</a>: Fix: Skip vendor and non-source folders when registering module controllers (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43030">#43030</a>: Update Symfony components after 6.4.47 release (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42856">#42856</a>: Update Symfony components after 6.4.46 release (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42851">#42851</a>: Harden extra property definitions on the write and read paths (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42831">#42831</a>: Add changelog for PrestaShop 9.2.0 RC1 (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42771">#42771</a>: Attach the shop logo only to emails that show it (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42021">#42021</a>: Use CSPRNG for password reset token generation (by <a href="https://github.com/nabhan06">@nabhan06</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41964">#41964</a>: Allow scalar CQRS command results to be returned by the Admin API (by <a href="https://github.com/PrestaEdit">@PrestaEdit</a>)</li>
+</ul>
+</li>
+<li>Bug fix:
+<ul>
+<li>Update smarty/smarty to 4.6.1 (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43829">#43829</a>: Explain how to customize the .env contents (by <a href="https://github.com/Quetzacoalt91">@Quetzacoalt91</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43765">#43765</a>: Keep core pages working when a module hook throws an Error (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43738">#43738</a>: Keep the only SuperAdmin enabled and SuperAdmin when editing an employee (by <a href="https://github.com/cnavarro-prestashop">@cnavarro-prestashop</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43726">#43726</a>: Check automatic cart rules on the updated cart, not the context one (by <a href="https://github.com/pierre-kiwik">@pierre-kiwik</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43715">#43715</a>: Order States: Add a email template validator and fix payload with the proper getter (by <a href="https://github.com/Quetzacoalt91">@Quetzacoalt91</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43595">#43595</a>: Fix deprecation in Shop::getGroupFromShop() with a null shop id on PHP 8.5 (by <a href="https://github.com/MikeFTV">@MikeFTV</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43591">#43591</a>: Let FileLogger write to stream wrappers and throw instead of dying (by <a href="https://github.com/MaximeBen">@MaximeBen</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43461">#43461</a>: Export dot files of the theme, except .env (by <a href="https://github.com/pierre-kiwik">@pierre-kiwik</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43443">#43443</a>: Update psgdpr to 1.4.4 (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43394">#43394</a>: Fix: Show the shop name unescaped in the text part of emails (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43343">#43343</a>: Update phpoffice/phpspreadsheet to 1.30.7 (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43336">#43336</a>: Lock every application as soon as the Symfony cache clear is requested [OS-124] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43303">#43303</a>: Fix: Clear customer address caches in Customer::resetAddressCache (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43302">#43302</a>: Customer service: reply without an employee in the context, refuse an unknown thread (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43298">#43298</a>: Permissions configuration: compute the edit right for the queried profile, deny back office pages to non-employee users (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43276">#43276</a>: Employee: handle a missing context employee, edit only the fields set on the command (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43270">#43270</a>: OrderReturn: refuse deleting an unknown line, collect the failures of the bulk deletes (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43269">#43269</a>: CMS: read the root category, refuse an unknown parent category (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43268">#43268</a>: OrderState: keep the unremovable states on bulk delete, merge the localized values on edit (by <a href="https://github.com/nicosomb">@nicosomb</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43166">#43166</a>: Use an anonymous employee in CLI commands instead of employee 42 (by <a href="https://github.com/Jeremie-Kiwik">@Jeremie-Kiwik</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43116">#43116</a>: Admin API: customer fixes, API test environment and OpenAPI documentation improvements (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43108">#43108</a>: Fix PHP 8.5 deprecation of finfo_close() (by <a href="https://github.com/arshidkv12">@arshidkv12</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43065">#43065</a>: FIX: Skip non-template files when warming up the Twig cache (by <a href="https://github.com/LameuleFR">@LameuleFR</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43063">#43063</a>: Invalidate Customer groups cache in cleanGroups() and addGroups() (by <a href="https://github.com/lucasell95">@lucasell95</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42977">#42977</a>: Fix: Payment created on a paid order status keeps only the first 9 characters of the order reference (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42765">#42765</a>: Remove deprecated imagedestroy calls (by <a href="https://github.com/Codencode">@Codencode</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42753">#42753</a>: Declare the HTML5 elements to HTML Purifier so CMS content keeps its structure (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42716">#42716</a>: Give the session handler a lifetime, not an expiry date (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42539">#42539</a>: Fix shipment entity (by <a href="https://github.com/Quetzacoalt91">@Quetzacoalt91</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42319">#42319</a>: Allow an already invalid object to be soft deleted (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42307">#42307</a>: Let the caller name the author of a stock movement (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42160">#42160</a>: Check escapeshellarg before shelling out to detect a mime type (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41869">#41869</a>: Fix BIGINT UNSIGNED underflow when recomputing reserved stock quantity (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41858">#41858</a>: Fix CMS::getCMSContent ignoring target shop default language (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41848">#41848</a>: Don&rsquo;t fatal on invokable controllers when resolving multishop context (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41838">#41838</a>: Prevent a malformed translation from fataling the front office (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41833">#41833</a>: Set the default currency on the context when a console command starts (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-cw6r-fp2q-93mx">GHSA-cw6r-fp2q-93mx</a>: Harden debug tools access (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+</ul>
+</li>
+<li>Refactoring:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43819">#43819</a>: Use softDeleteObjectModel when versioning a carrier (by <a href="https://github.com/Hlavtox">@Hlavtox</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43666">#43666</a>: Remove obsolete Doctrine annotation metadata loader (by <a href="https://github.com/ChillCode">@ChillCode</a>)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Installer:
+<ul>
+<li>Improvement:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43848">#43848</a>: Update default catalog 9.2.x (by <a href="https://github.com/ps-jarvis">@ps-jarvis</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43730">#43730</a>: Remove the CodeRabbit configuration from the release (by <a href="https://github.com/M0rgan01">@M0rgan01</a>)</li>
+</ul>
+</li>
+<li>Bug fix:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43016">#43016</a>: Fix CLI installer crash when a previous run left an unreachable parameters.php (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43011">#43011</a>: Fix url to installation doc in the installer (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42294">#42294</a>: Move the admin folder across devices instead of failing the install (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Web Services:
+<ul>
+<li>Improvement:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43147">#43147</a>: Describe the experimental multistore support in the Admin API doc (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+</ul>
+</li>
+<li>Bug fix:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43515">#43515</a>: Pin ps_apiresources without the polyfill autoload file (by <a href="https://github.com/M0rgan01">@M0rgan01</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42336">#42336</a>: Keep the invoice number when the webservice changes an order status (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/41870">#41870</a>: Do not turn PHP deprecation notices into webservice 500 errors (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Tests:
+<ul>
+<li>Improvement:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43796">#43796</a>: UI Tests : API : Add test for PATCH /attributes/attributes/{attributeId} (by <a href="https://github.com/Progi1984">@Progi1984</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43759">#43759</a>: UI Tests : API : Add test for GET /attachments/search (by <a href="https://github.com/Progi1984">@Progi1984</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43737">#43737</a>: Name the JS unit test check without the Node version (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43697">#43697</a>: Functional Tests : Bump @prestashop-core/ui-testing (by <a href="https://github.com/Progi1984">@Progi1984</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43624">#43624</a>: Functional Tests : Bump @prestashop-core/ui-testing (by <a href="https://github.com/Progi1984">@Progi1984</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43580">#43580</a>: E2E Tests : Use Node 26 (by <a href="https://github.com/Progi1984">@Progi1984</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43556">#43556</a>: Expect the tax rules listing of a tax rules group in the Admin API endpoints (by <a href="https://github.com/M0rgan01">@M0rgan01</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43541">#43541</a>: Point ps_apiresources back to upstream dev and drop the tests patch (by <a href="https://github.com/M0rgan01">@M0rgan01</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43511">#43511</a>: Functional Tests : Bump @prestashop-core/ui-testing (by <a href="https://github.com/Progi1984">@Progi1984</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43496">#43496</a>: Add the product feature values endpoints to the expected Admin API endpoint list [OS-73] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43408">#43408</a>: Restore the context after each AdminControllerTest test (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43110">#43110</a>: Fix PHP 8.5 Reflection setAccessible() deprecation (by <a href="https://github.com/arshidkv12">@arshidkv12</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43014">#43014</a>: Complete the extra property tests and clean the ExtraProperty AI context [OS-156] (by <a href="https://github.com/jolelievre">@jolelievre</a>)</li>
+</ul>
+</li>
+<li>Bug fix:
+<ul>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43818">#43818</a>: Mark the hook execution of the module error test as impure for PHPStan 2 (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43709">#43709</a>: Stop the front-office discount scenarios from expiring with the calendar (by <a href="https://github.com/M0rgan01">@M0rgan01</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43456">#43456</a>: Check that the Wall of Fame modal shows a company, not a given live value [OS-179] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43454">#43454</a>: Fix docker logs export in sanity workflow (by <a href="https://github.com/marsaldev">@marsaldev</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43391">#43391</a>: Collect the two LanguageFormDataProvider default-data tests (by <a href="https://github.com/dylanpulver">@dylanpulver</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43378">#43378</a>: Bump the UI testing library to the commit fixing the stock bulk edit wait [OS-146] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43368">#43368</a>: Update tests UI dependencies (by <a href="https://github.com/Quetzacoalt91">@Quetzacoalt91</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/43295">#43295</a>: Wait for the email to be listed by maildev in the password reset Behat step [OS-132] (by <a href="https://github.com/mattgoud">@mattgoud</a>)</li>
+<li><a href="https://github.com/PrestaShop/PrestaShop/pull/42957">#42957</a>: Pass the shop list resolver in the invokable controller shop context test (by <a href="https://github.com/boo-code">@boo-code</a>)</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="acknowledgments">Acknowledgments</h2>
+<p>A warm welcome to the new contributors joining this cycle: <a href="https://github.com/30knees">@30knees</a>, <a href="https://github.com/arshidkv12">Arshid</a>, <a href="https://github.com/dylanpulver">Dylan Pulver</a>, <a href="https://github.com/falydev">Faly Dev</a>, <a href="https://github.com/khushi-git-7">Khushi</a>, <a href="https://github.com/lucasell95">@lucasell95</a>, <a href="https://github.com/webglobepl">Maciek</a>, <a href="https://github.com/mateusznarowski">Mateusz Narowski</a>, <a href="https://github.com/MaximeBen">Maxime Bénard</a>, <a href="https://github.com/MikeFTV">Mickael Saidi</a>, <a href="https://github.com/Nexory">Nexory</a>, <a href="https://github.com/Pascal-Devif">Pascal Devif</a>, <a href="https://github.com/pierre-kiwik">@pierre-kiwik</a> and <a href="https://github.com/riccardonovelli">@riccardonovelli</a>. Their first contributions are part of this release. Thank you and welcome!</p>
+
+    <p>A huge thank you to everyone who contributed to this release! Your dedication helps make PrestaShop stronger, more secure, and better for everyone. We truly appreciate your time and expertise.</p>
+    <p>Want to join the movement? <a href="https://www.prestashop-project.org/get-involved/">Start contributing today</a> and help shape the future of open source e-commerce!</p>
+
+
+<div class="avatars-grid">
+    
+        <a href="https://github.com/30knees" title="30knees" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/30knees.png?size=200" width="96" height="96" alt="30knees">
+            <span class="contributor-name">30knees</span>
+        </a>
+    
+        <a href="https://github.com/aomaxime" title="aomaxime" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/aomaxime.png?size=200" width="96" height="96" alt="aomaxime">
+            <span class="contributor-name">aomaxime</span>
+        </a>
+    
+        <a href="https://github.com/arshidkv12" title="arshidkv12" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/arshidkv12.png?size=200" width="96" height="96" alt="arshidkv12">
+            <span class="contributor-name">arshidkv12</span>
+        </a>
+    
+        <a href="https://github.com/axel-paillaud" title="axel-paillaud" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/axel-paillaud.png?size=200" width="96" height="96" alt="axel-paillaud">
+            <span class="contributor-name">axel-paillaud</span>
+        </a>
+    
+        <a href="https://github.com/boo-code" title="boo-code" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/boo-code.png?size=200" width="96" height="96" alt="boo-code">
+            <span class="contributor-name">boo-code</span>
+        </a>
+    
+        <a href="https://github.com/ChillCode" title="ChillCode" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/ChillCode.png?size=200" width="96" height="96" alt="ChillCode">
+            <span class="contributor-name">ChillCode</span>
+        </a>
+    
+        <a href="https://github.com/cnavarro-prestashop" title="cnavarro-prestashop" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/cnavarro-prestashop.png?size=200" width="96" height="96" alt="cnavarro-prestashop">
+            <span class="contributor-name">cnavarro-prestashop</span>
+        </a>
+    
+        <a href="https://github.com/Codencode" title="Codencode" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Codencode.png?size=200" width="96" height="96" alt="Codencode">
+            <span class="contributor-name">Codencode</span>
+        </a>
+    
+        <a href="https://github.com/denys202" title="denys202" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/denys202.png?size=200" width="96" height="96" alt="denys202">
+            <span class="contributor-name">denys202</span>
+        </a>
+    
+        <a href="https://github.com/dylanpulver" title="dylanpulver" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/dylanpulver.png?size=200" width="96" height="96" alt="dylanpulver">
+            <span class="contributor-name">dylanpulver</span>
+        </a>
+    
+        <a href="https://github.com/falydev" title="falydev" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/falydev.png?size=200" width="96" height="96" alt="falydev">
+            <span class="contributor-name">falydev</span>
+        </a>
+    
+        <a href="https://github.com/gross-nvs" title="gross-nvs" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/gross-nvs.png?size=200" width="96" height="96" alt="gross-nvs">
+            <span class="contributor-name">gross-nvs</span>
+        </a>
+    
+        <a href="https://github.com/Hlavtox" title="Hlavtox" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Hlavtox.png?size=200" width="96" height="96" alt="Hlavtox">
+            <span class="contributor-name">Hlavtox</span>
+        </a>
+    
+        <a href="https://github.com/Jeremie-Kiwik" title="Jeremie-Kiwik" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Jeremie-Kiwik.png?size=200" width="96" height="96" alt="Jeremie-Kiwik">
+            <span class="contributor-name">Jeremie-Kiwik</span>
+        </a>
+    
+        <a href="https://github.com/jolelievre" title="jolelievre" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/jolelievre.png?size=200" width="96" height="96" alt="jolelievre">
+            <span class="contributor-name">jolelievre</span>
+        </a>
+    
+        <a href="https://github.com/Kaikina" title="Kaikina" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Kaikina.png?size=200" width="96" height="96" alt="Kaikina">
+            <span class="contributor-name">Kaikina</span>
+        </a>
+    
+        <a href="https://github.com/khushi-git-7" title="khushi-git-7" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/khushi-git-7.png?size=200" width="96" height="96" alt="khushi-git-7">
+            <span class="contributor-name">khushi-git-7</span>
+        </a>
+    
+        <a href="https://github.com/LameuleFR" title="LameuleFR" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/LameuleFR.png?size=200" width="96" height="96" alt="LameuleFR">
+            <span class="contributor-name">LameuleFR</span>
+        </a>
+    
+        <a href="https://github.com/lucasell95" title="lucasell95" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/lucasell95.png?size=200" width="96" height="96" alt="lucasell95">
+            <span class="contributor-name">lucasell95</span>
+        </a>
+    
+        <a href="https://github.com/M0rgan01" title="M0rgan01" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/M0rgan01.png?size=200" width="96" height="96" alt="M0rgan01">
+            <span class="contributor-name">M0rgan01</span>
+        </a>
+    
+        <a href="https://github.com/marsaldev" title="marsaldev" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/marsaldev.png?size=200" width="96" height="96" alt="marsaldev">
+            <span class="contributor-name">marsaldev</span>
+        </a>
+    
+        <a href="https://github.com/mateusznarowski" title="mateusznarowski" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/mateusznarowski.png?size=200" width="96" height="96" alt="mateusznarowski">
+            <span class="contributor-name">mateusznarowski</span>
+        </a>
+    
+        <a href="https://github.com/mattgoud" title="mattgoud" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/mattgoud.png?size=200" width="96" height="96" alt="mattgoud">
+            <span class="contributor-name">mattgoud</span>
+        </a>
+    
+        <a href="https://github.com/matthieu-rolland" title="matthieu-rolland" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/matthieu-rolland.png?size=200" width="96" height="96" alt="matthieu-rolland">
+            <span class="contributor-name">matthieu-rolland</span>
+        </a>
+    
+        <a href="https://github.com/MaximeBen" title="MaximeBen" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/MaximeBen.png?size=200" width="96" height="96" alt="MaximeBen">
+            <span class="contributor-name">MaximeBen</span>
+        </a>
+    
+        <a href="https://github.com/MikeFTV" title="MikeFTV" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/MikeFTV.png?size=200" width="96" height="96" alt="MikeFTV">
+            <span class="contributor-name">MikeFTV</span>
+        </a>
+    
+        <a href="https://github.com/nabhan06" title="nabhan06" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/nabhan06.png?size=200" width="96" height="96" alt="nabhan06">
+            <span class="contributor-name">nabhan06</span>
+        </a>
+    
+        <a href="https://github.com/Nexory" title="Nexory" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Nexory.png?size=200" width="96" height="96" alt="Nexory">
+            <span class="contributor-name">Nexory</span>
+        </a>
+    
+        <a href="https://github.com/nicohery" title="nicohery" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/nicohery.png?size=200" width="96" height="96" alt="nicohery">
+            <span class="contributor-name">nicohery</span>
+        </a>
+    
+        <a href="https://github.com/nicosomb" title="nicosomb" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/nicosomb.png?size=200" width="96" height="96" alt="nicosomb">
+            <span class="contributor-name">nicosomb</span>
+        </a>
+    
+        <a href="https://github.com/Pascal-Devif" title="Pascal-Devif" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Pascal-Devif.png?size=200" width="96" height="96" alt="Pascal-Devif">
+            <span class="contributor-name">Pascal-Devif</span>
+        </a>
+    
+        <a href="https://github.com/pierre-kiwik" title="pierre-kiwik" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/pierre-kiwik.png?size=200" width="96" height="96" alt="pierre-kiwik">
+            <span class="contributor-name">pierre-kiwik</span>
+        </a>
+    
+        <a href="https://github.com/PrestaEdit" title="PrestaEdit" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/PrestaEdit.png?size=200" width="96" height="96" alt="PrestaEdit">
+            <span class="contributor-name">PrestaEdit</span>
+        </a>
+    
+        <a href="https://github.com/Prestaplugins" title="Prestaplugins" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Prestaplugins.png?size=200" width="96" height="96" alt="Prestaplugins">
+            <span class="contributor-name">Prestaplugins</span>
+        </a>
+    
+        <a href="https://github.com/Progi1984" title="Progi1984" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Progi1984.png?size=200" width="96" height="96" alt="Progi1984">
+            <span class="contributor-name">Progi1984</span>
+        </a>
+    
+        <a href="https://github.com/Quetzacoalt91" title="Quetzacoalt91" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Quetzacoalt91.png?size=200" width="96" height="96" alt="Quetzacoalt91">
+            <span class="contributor-name">Quetzacoalt91</span>
+        </a>
+    
+        <a href="https://github.com/riccardonovelli" title="riccardonovelli" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/riccardonovelli.png?size=200" width="96" height="96" alt="riccardonovelli">
+            <span class="contributor-name">riccardonovelli</span>
+        </a>
+    
+        <a href="https://github.com/SebBareyre" title="SebBareyre" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/SebBareyre.png?size=200" width="96" height="96" alt="SebBareyre">
+            <span class="contributor-name">SebBareyre</span>
+        </a>
+    
+        <a href="https://github.com/ShaiMagal" title="ShaiMagal" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/ShaiMagal.png?size=200" width="96" height="96" alt="ShaiMagal">
+            <span class="contributor-name">ShaiMagal</span>
+        </a>
+    
+        <a href="https://github.com/tblivet" title="tblivet" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/tblivet.png?size=200" width="96" height="96" alt="tblivet">
+            <span class="contributor-name">tblivet</span>
+        </a>
+    
+        <a href="https://github.com/Touxten" title="Touxten" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/Touxten.png?size=200" width="96" height="96" alt="Touxten">
+            <span class="contributor-name">Touxten</span>
+        </a>
+    
+        <a href="https://github.com/webglobepl" title="webglobepl" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="https://github.com/webglobepl.png?size=200" width="96" height="96" alt="webglobepl">
+            <span class="contributor-name">webglobepl</span>
+        </a>
+    
+</div>
+
+
+
+          </article>
+
+            
+
+
+              <div class="post-meta">
+    <div class="row">
+
+      <div class="col-md-4">
+        <ul class="details">
+          <li class="hidden-md hidden-lg">Dec 17, 2026</li>
+
+          
+            <li>
+              <i class="icon-tag"></i>
+              
+  <a class="label label-primary" href="/tag/version/">version</a>
+
+  <a class="label label-primary" href="/tag/patch/">patch</a>
+
+  <a class="label label-primary" href="/tag/releases/">releases</a>
+
+  <a class="label label-primary" href="/tag/security/">security</a>
+
+  <a class="label label-primary" href="/tag/9.2/">9.2</a>
+
+  <a class="label label-primary" href="/tag/9.2.x/">9.2.x</a>
+
+
+            </li>
+          
+
+        </ul>
+      </div>
+
+      
+          <div class="col-md-8">
+  <div class="author-details">
+
+    <div class="row">
+      <div class="col-md-11 col-md-offset-1">
+
+          
+              
+
+                <h5>About the author</h5>
+
+                
+    <h4>
+      <a href="https://build.prestashop-project.org/authors/prestashop/">PrestaShop team</a>
+      <span></span>
+    </h4>
+
+    
+
+
+
+
+
+
+              
+          
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<div class="newsletter-section">
+  <div class="newsletter-text">
+    <p>Want to stay up-to-date with the PrestaShop project and the technical development of PrestaShop?</p>
+  </div>
+
+  <div class="subscribe-btn-container">
+    <a id="subscribe-button" class="cta cta--pattern cta-dark"><span>Subscribe to our newsletter</span></a>
+  </div>
+
+  <div id="subscription-form" class="subscription-form">
+    <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script>
+    <script>
+      hbspt.forms.create({
+        region: "na1",
+        portalId: "4323170",
+        formId: "94e069e0-99ec-4c38-964a-82a27750044e"
+      });
+    </script>
+  </div>
+</div>
+
+<script>
+  document.getElementById('subscribe-button').addEventListener('click', function () {
+    var formDiv = document.getElementById('subscription-form');
+    formDiv.style.display = (formDiv.style.display === 'none' || formDiv.style.display === '') ? 'block' : 'none';
+  });
+</script>
+
+<style>
+  .newsletter-section {
+    border-top: 1px solid #e8e8e8;
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex; flex-direction: column;
+  }
+
+  .newsletter-text {
+    margin: auto;
+    max-width: 80%;
+    align-content: center;
+  }
+
+  .newsletter-text p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #595959;
+  }
+
+  .subscribe-btn-container {
+    margin-bottom: 20px;
+  }
+
+  #subscription-form {
+    display: none;
+    margin-top: 20px;
+    text-align: left;
+  }
+</style>
+      
+
+    </div>
+  </div>
+
+
+        </div>
+      </div>
+
+      <div class="row">
+  <div class="col-md-12">
+    <div id="disqus_thread"></div><div id="disqus_thread"></div>
+        <script type="application/javascript">
+          window.disqus_config = function () {
+              
+              
+              this.page.url = 'https:\/\/build.prestashop-project.org\/news\/2026\/prestashop-9-2-2-maintenance-release\/';
+          };
+          (function() {
+            if (["localhost", "127.0.0.1"].indexOf(window.location.hostname) != -1) {
+              document.getElementById('disqus_thread').innerHTML = 'Disqus comments not available by default when the website is previewed locally.';
+              return;
+            }
+            var d = document, s = d.createElement('script'); s.async = true;
+            s.src = '//' + "prestashopbuild" + '.disqus.com/embed.js';
+            s.setAttribute('data-timestamp', +new Date());
+            (d.head || d.body).appendChild(s);
+          })();
+        </script>
+        <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript></div>
+</div>
+
+    </div>
+
+      </div>
+    </div>
+
+    <footer class="site-footer">
+  <div class="container">
+
+    <div class="row footer-columns">
+      <div class="col-xs-12 col-md-3 footer-brand">
+        <a class="footer-logo" href="https://www.prestashop-project.org" target="_self" title="Create your online store with PrestaShop">
+          <img id="logo-dotcom" src="/assets/images/theme/2024-logo.svg" alt="Create your online store">
+        </a>
+        <p class="footer-tagline">Official PrestaShop project blog written by
+          <a href="/authors">its members and contributors</a>.
+        </p>
+      </div>
+
+      <div class="col-xs-12 col-md-8 col-md-offset-1">
+        <div class="row">
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">Start developing</h5>
+            <ul class="footer-links">
+              <li><a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Developer Documentation&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="https://github.com/PrestaShop/PrestaShop/releases" target="_blank" rel="noopener noreferrer">Download
+                  sources <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="https://www.prestashop-project.org/slack/" target="_blank" rel="noopener noreferrer">Join Slack Community&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/howtos/">How-to Guides</a></li>
+              <li><a href="/tools/">Development Tools</a></li>
+            </ul>
+          </div>
+
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">Stay updated</h5>
+            <ul class="footer-links">
+              <li><a href="/tag/releases/">Latest Releases</a></li>
+              <li><a href="/tag/live-update/">Live Updates</a></li>
+              <li><a href="/tag/core-monthly/">Core Monthly</a></li>
+              <li><a href="https://www.youtube.com/@prestashopproject" target="_blank" rel="noopener noreferrer">YouTube Channel&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/tag/9.0/">PrestaShop 9.x</a></li>
+              <li><a href="/tag/8.2/">PrestaShop 8.x</a></li>
+            </ul>
+          </div>
+
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">Community</h5>
+            <ul class="footer-links">
+              <li><a href="https://github.com/PrestaShop/PrestaShop/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="https://www.prestashop-project.org/slack/" target="_blank" rel="noopener noreferrer">Slack Community&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="http://contributors.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Contributors&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/howtos/misc/contribute-to-prestashop/">Contributor's Guide</a></li>
+              <li><a href="http://translators.prestashop.com/" target="_blank" rel="noopener noreferrer">Translators&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/tag/event/">Events</a></li>
+            </ul>
+          </div>
+
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">More</h5>
+            <ul class="footer-links">
+              <li><a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Docs&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/about/">About us</a></li>
+              <li><a href="/newsletter/">Newsletter</a></li>
+              <li><a href="/contact/">Contact us</a></li>
+              <li><a href="/feed.xml">RSS</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row footer-bottom">
+      <div id="social-icons" class="col-sm-12">
+
+        
+
+        <a href="https://www.youtube.com/@prestashopproject/" title="YouTube channel">
+          <i class="icon-youtube-alt"></i>
+        </a>
+
+        
+
+        
+
+        
+
+        <a href="/feed.xml" title="RSS feed for this blog">
+          <i class="icon-rss"></i>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+<script type="text/javascript" src="/js/vendors/jquery-2.1.4.min.js"></script>
+<script type="text/javascript" src="/js/vendors/bootstrap.min.js"></script>
+
+<script type="text/javascript" src="/js/vendors/md5.js"></script>
+
+<script type="text/javascript" src="/js/app.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/autocomplete.js/0/autocomplete.min.js"></script>
+  <script type="text/javascript">
+
+    var client = algoliasearch("17LZR6CZEL", "79e7d4e77871f415092b78b82a66eaf0");
+    var index = client.initIndex('blog');
+
+    
+    autocomplete('#aa-search-input',
+      { hint: false, debug: false, autoselect: false, minLength: 4 }, {
+        source: autocomplete.sources.hits(index, {hitsPerPage: 6}),
+        
+        displayKey: 'name',
+        
+        templates: {
+          
+          suggestion: function(hit) {
+            var str =
+              '<a href="' + hit.url + '">' +
+              '<span class="hit-title"> ' + hit._highlightResult.title.value + '</span>' +
+              '</a>'
+            ;
+
+            return str;
+          },
+          
+          empty: function() {
+            return '<div class="empty-result">Sorry we couldn\'t find anything.</div>';
+          },
+          footer: function() {
+            return '<p class="algolia-credits">Powered by <img src="/assets/images/theme/algolia.jpg"></p>';
+          }
+        }
+      });
+  </script>
+
+
+
+    
+    <script>
+      window.axeptioSettings = {
+        userCookiesDomain: "prestashop-project.org",
+        clientId: "6859145f7baee141c249caa3",
+        cookiesVersion: "fr-eu-23-06-2025",
+        googleConsentMode: {
+          default: {
+            analytics_storage: "denied",
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            wait_for_update: 500
+          }
+        }
+      };
+      (function(d, s) {
+        var t = d.getElementsByTagName(s)[0], e = d.createElement(s);
+        e.async = true; e.src = "//static.axept.io/sdk.js";
+        t.parentNode.insertBefore(e, t);
+      })(document, "script");
+    </script>
+    
+  </body>
+</html>

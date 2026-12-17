@@ -6,7 +6,16 @@
     <description>Recent content in Releases on PrestaShop Developers&#39; blog</description>
     <generator>Hugo -- gohugo.io</generator>
   <language>en-us</language>
-      <lastBuildDate>Mon, 09 Nov 2026 07:00:00 +0100</lastBuildDate><atom:link href="https://build.prestashop-project.org/tag/releases/feed.xml" rel="self" type="application/rss+xml" />
+      <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0100</lastBuildDate><atom:link href="https://build.prestashop-project.org/tag/releases/feed.xml" rel="self" type="application/rss+xml" />
+        <item>
+          <title>PrestaShop 9.2.2 is available</title>
+          <link>https://build.prestashop-project.org/news/2026/prestashop-9-2-2-maintenance-release/</link>
+          <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+            
+          <guid>https://build.prestashop-project.org/news/2026/prestashop-9-2-2-maintenance-release/</guid>
+          <description>PrestaShop 9.2.2 is now available. This is the first regular maintenance release for the 9.2 branch, and it includes one critical security fix, announced earlier this week. It also brings nearly two hundred merged pull requests: bug fixes, performance improvements and updated dependencies, several of which fix published security advisories. Updating as soon as possible is strongly recommended.</description>
+        </item>
+      
         <item>
           <title>PrestaShop 9.2.1 is available</title>
           <link>https://build.prestashop-project.org/news/2026/prestashop-9-2-1-security-release/</link>
@@ -131,15 +140,6 @@
             
           <guid>https://build.prestashop-project.org/news/2026/prestashop-8-2-5-maintenance-release/</guid>
           <description>PrestaShop 8.2.5 is available. This security patch for the 8.2 branch addresses two vulnerabilities: a stored XSS issue in back office templates and an improper use of the validation framework.</description>
-        </item>
-      
-        <item>
-          <title>PrestaShop 9.1 is available</title>
-          <link>https://build.prestashop-project.org/news/2026/prestashop-9-1-0-available/</link>
-          <pubDate>Mon, 23 Mar 2026 00:00:00 +0100</pubDate>
-            
-          <guid>https://build.prestashop-project.org/news/2026/prestashop-9-1-0-available/</guid>
-          <description>PrestaShop 9.1 is now available for download. The headline of this release is Hummingbird 2.0, which becomes the default front office theme, delivering a modern, accessible, and high-performance storefront out of the box. This version also introduces two experimental features (multi-carrier shipping and a redesigned discount system), along with dozens of improvements and bug fixes.</description>
         </item>
       
   </channel>

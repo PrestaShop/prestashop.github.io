@@ -4,7 +4,7 @@
   <head>
     <meta charset="utf-8">
     <title>PrestaShop 9.2.2 is available</title>
-    <link href="/style.css?1797507303" rel="stylesheet">
+    <link href="/style.css?1797508827" rel="stylesheet">
 
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" />
 
@@ -260,6 +260,63 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
               <p>PrestaShop 9.2.2 is now available. This is the first regular maintenance release for the 9.2 branch, and it includes <strong>one critical security fix</strong>, <a href="/news/2026/prestashop-9-2-2-upcoming-security-release/">announced earlier this week</a>. It also brings nearly two hundred merged pull requests: bug fixes, performance improvements and updated dependencies, several of which fix published security advisories. Updating as soon as possible is strongly recommended.</p>
 <p><img src="/assets/images/2026/12/9.2.2_1534x434.png" alt="PrestaShop 9.2.2 is available!"></p>
+<hr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p class="text-center">
+  <a href="#download-prestashop-922" class="cta cta--pattern"><span>Download & upgrade instructions</span></a>
+</p>
+
+
+<nav class="table-of-contents" role="navigation">
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#security-fixes">Security fixes</a>
+          <ul>
+            <li><a href="#how-to-rotate-the-secrets-of-parametersphp">How to rotate the secrets of <code>parameters.php</code></a></li>
+            <li><a href="#updated-dependencies">Updated dependencies</a></li>
+          </ul>
+        </li>
+        <li><a href="#cant-update-right-away">Can&rsquo;t update right away?</a>
+          <ul>
+            <li><a href="#disable-debug-mode">Disable debug mode</a></li>
+            <li><a href="#block-the-profiler-urls-on-your-web-server">Block the profiler URLs on your web server</a></li>
+            <li><a href="#create-a-cloudflare-rule">Create a Cloudflare rule</a></li>
+            <li><a href="#apply-the-fix-manually">Apply the fix manually</a></li>
+          </ul>
+        </li>
+        <li><a href="#what-else-is-in-922">What else is in 9.2.2?</a>
+          <ul>
+            <li><a href="#faster-pages">Faster pages</a></li>
+            <li><a href="#a-more-resilient-core">A more resilient core</a></li>
+            <li><a href="#orders-carts-and-catalog">Orders, carts and catalog</a></li>
+            <li><a href="#under-the-hood">Under the hood</a></li>
+          </ul>
+        </li>
+        <li><a href="#download-prestashop-922">Download PrestaShop 9.2.2</a></li>
+        <li><a href="#update-to-prestashop-922">Update to PrestaShop 9.2.2</a></li>
+        <li><a href="#full-changelog">Full changelog</a></li>
+        <li><a href="#acknowledgments">Acknowledgments</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</nav>
+
 <h2 id="security-fixes">Security fixes</h2>
 <ul>
 <li><strong>Symfony profiler reachable without authentication in debug mode, exposing the shop files and secrets</strong> (Severity: Critical 9.8/10, CWE-306, CWE-489)

@@ -17,6 +17,10 @@ tags:
 - "9.2.x"
 ---
 
+{{% notice type="warning" title="Update, 17 December 2026: PrestaShop 9.2.2 is available" %}}
+PrestaShop 9.2.2 is out. Read the [release notes]({{< relref "/news/releases/prestashop-9-2-2-maintenance-release" >}}) to learn which shops are exposed, how to update, and how to protect your shop if you cannot update right away.
+{{% /notice %}}
+
 This week, on **Thursday 17 December 2026**, we will release PrestaShop 9.2.2. Alongside the regular bug fixes and improvements of a maintenance release, it includes **one critical security fix**. We are announcing it a few days in advance so you can plan the update of your shops.
 
 ## What we can share today
@@ -32,8 +36,6 @@ To protect shops until the patch is out, we are not publishing the details of th
 * **Plan the update for Thursday.** Book the time with your team or your agency, and make sure you have a recent backup of your files and database.
 * **Check that you can update.** Make sure the [Update Assistant](https://github.com/PrestaShop/autoupgrade/releases/) is up to date on your shop, and test the update on a staging copy first if you have one.
 * **Review your security basics.** Our [security hygiene checklist]({{< relref "/news/posts/2026/security-hygiene-for-prestashop-stores" >}}) covers the measures that limit the impact of most vulnerabilities, critical ones included.
-
-We will update this article with a link to the release notes as soon as PrestaShop 9.2.2 is available.
 
 ## Found a vulnerability?
 

@@ -21,6 +21,12 @@ PrestaShop 9.2.2 is now available. This is the first regular maintenance release
 
 ![PrestaShop 9.2.2 is available!](/assets/images/2026/12/9.2.2_1534x434.png)
 
+---
+
+{{< cta "#download-prestashop-922" >}}Download & upgrade instructions{{< /cta >}}
+
+{{< toc >}}
+
 ## Security fixes
 
 * **Symfony profiler reachable without authentication in debug mode, exposing the shop files and secrets** (Severity: Critical 9.8/10, CWE-306, CWE-489)

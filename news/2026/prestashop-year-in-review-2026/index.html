@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <title>PrestaShop 2026: Year in Review</title>
+    <link href="/style.css?1798466438" rel="stylesheet">
+
+    <link rel="shortcut icon" type="image/png" href="/favicon.ico" />
+
+    <meta name="viewport" content="width=device-width initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    
+<meta property="og:title" content="PrestaShop 2026: Year in Review" />
+<meta property="og:description" content="A year ago, we closed 2025 with PrestaShop 9 freshly released and the promise of a busy 2026. The promise was kept. This year we shipped two minor versions, made Hummingbird 2 the default theme, brought One Page Checkout, Extra Properties and an AI assistant into the core, and met more than 500 of you in Lyon for the very first PS Summit." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://build.prestashop-project.org/news/2026/prestashop-year-in-review-2026/" />
+    <meta property="og:image" content="https://build.prestashop-project.org//assets/images/2026/12/year-in-review-2026_1200x628.png"/>
+    <meta property="article:section" content="news" />
+    <meta property="article:published_time" content="2026-12-28T00:00:00+01:00" />
+    <meta property="article:modified_time" content="2026-12-28T00:00:00+01:00" />
+
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:image" content="https://build.prestashop-project.org//assets/images/2026/12/year-in-review-2026_1024x512.png">
+<meta name="twitter:title" content="PrestaShop 2026: Year in Review"/>
+<meta name="twitter:description" content="Two minor releases, a new default theme, AI in the back office, and our first PS Summit: a look back at the year."/>
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KF9S835S');</script>
+
+    
+</head>
+
+
+  <body>
+  
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KF9S835S" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  
+  
+  <header class="site-header">
+
+  <div class="container">
+    <div class="row clearfix">
+
+      <button class="menu-button" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+        <svg class="icon-hamburger" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+      </button>
+
+      <div id="logo" class="">
+        
+        <a href="https://build.prestashop-project.org/">
+          <img src="/assets/images/theme/2024-logo.svg" alt="PrestaShop Developers&#39; blog Logo">
+        </a>
+      </div>
+
+      <div id="navigation" class="">
+        <div class="mobile-nav-panels">
+          <div class="mobile-nav-panel mobile-nav-main">
+            <nav>
+  <ul id="main-navigation" class="nav navbar-nav navbar-collapse">
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Start Developing <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Developer
+            Documentation <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a>
+        </li>
+        <li><a href="https://github.com/PrestaShop/PrestaShop/releases" target="_blank" rel="noopener noreferrer">Download sources <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="/tools">Useful Tools</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Stay Updated <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="/tag/releases/">Latest Releases</a></li>
+        <li><a href="/tag/9.0/">PrestaShop 9.x</a></li>
+        <li><a href="/tag/8.2/">PrestaShop 8.x</a></li>
+        <li><a href="/tag/live-update/">Live Updates</a></li>
+        <li><a href="/tag/core-monthly/">Core Monthly</a></li>
+        <li><a href="https://www.youtube.com/@prestashopproject" target="_blank" rel="noopener noreferrer">YouTube
+            Channel <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="/tag/event/">Events</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Community <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="https://www.prestashop-project.org/slack/" target="_blank" rel="noopener noreferrer">Join Slack
+            Community
+            <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="/howtos/misc/contribute-to-prestashop/">Contributor's Guide</a></li>
+        <li><a href="https://github.com/PrestaShop/PrestaShop/discussions" target="_blank"
+            rel="noopener noreferrer">GitHub Discussions <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span
+              class="sr-only"> (external link)</span></a></li>
+        <li><a href="http://contributors.prestashop-project.org/">Top Contributors
+            <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+        <li><a href="http://translators.prestashop.com/">Top Translators <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span
+              class="sr-only"> (external link)</span></a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+        aria-expanded="false">
+        Contact <span class="caret"></span>
+      </a>
+      <ul class="dropdown-menu">
+        <li>
+          <a href="https://www.prestashop-project.org/support" target="_blank" rel="noopener noreferrer">
+            Support <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/PrestaShop/PrestaShop/discussions" target="_blank"
+            rel="noopener noreferrer">GitHub
+            Discussions <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span>
+          </a>
+        </li>
+        <li>
+          <a href="/contact/">
+            Contact us
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li class="">
+      <a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Docs
+        <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a>
+    </li>
+  </ul>
+</nav>
+          </div>
+
+          <div class="mobile-nav-panel mobile-nav-submenu" aria-hidden="true">
+            <button type="button" class="mobile-nav-back" aria-label="Back">Back</button>
+            <div class="mobile-nav-submenu-title" aria-hidden="true"></div>
+            <ul class="mobile-nav-submenu-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="search-icon-wrapper">
+        <button id="search-toggle" aria-label="Search">
+          <i class="icon icon-magnifying-glass"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</header>
+
+<div id="search-overlay" class="search-overlay">
+  <div class="search-overlay-content">
+    <div class="search-overlay-header">
+      <i class="icon icon-magnifying-glass search-overlay-icon" aria-hidden="true"></i>
+
+      <div id="algolia-container">
+        <div class="aa-input-container" id="aa-input-container">
+          <input type="search" id="aa-search-input" class="aa-input-search form-control" placeholder="Search..." name="search" autocomplete="off" />
+        </div>
+      </div>
+
+      <button id="search-close" class="search-close" aria-label="Close search">×</button>
+    </div>
+  </div>
+</div>
+
+
+    <div class="page-content">
+      <div class="container">
+        
+  <div class="post">
+
+      <div class="row">
+        <div class="col-sm-12">
+
+          <header class="post-header">
+            <h1 class="page-title">PrestaShop 2026: Year in Review</h1>
+              
+                <h3 class="post-subtitle">Two minor releases, a new default theme, AI in the back office, and our first PS Summit: a look back at the year.</h3>
+              
+          </header>
+
+        </div>
+      </div>
+
+
+      <div class="row">
+        <div id="post-sidebar" class="col-md-2">
+
+          <aside class="author">
+              <div class="author-avatar clearfix">
+  
+  
+      <a href="https://build.prestashop-project.org/authors/marsaldev/">
+        <img class="img-circle" src="https://avatars.githubusercontent.com/u/48283112?v=4" alt="Marco Salvatore's picture">
+      </a>
+  
+</div>
+
+<div class="aside-meta">Written by</div>
+<div class="author-name">
+  
+    <div class="author-item">
+      <div class="author-display-name">
+        <a href="https://build.prestashop-project.org/authors/marsaldev/">Marco Salvatore</a>
+      </div>
+        
+          <div class="author-display-role">Solution Engineer</div>
+        
+    </div>
+  
+</div>
+
+          </aside>
+
+          <aside class="post-meta-sidebar">
+              <div class="aside-meta">Published</div>
+<p class="publish-date">
+    Dec 28, 2026
+</p>
+
+          </aside>
+
+          <aside class="share-buttons">
+              <div class="aside-meta">Share this</div>
+
+<a href="https://x.com/intent/post?text=PrestaShop&#43;2026%3A&#43;Year&#43;in&#43;Review&amp;url=https%3A%2F%2Fbuild.prestashop-project.org%2Fnews%2F2026%2Fprestashop-year-in-review-2026%2F&amp;via=&amp;related=" rel="nofollow" target="_blank" title="Share on X">
+    <svg class="icon-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M6 6L18 18M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+</a>
+
+<a href="https://facebook.com/sharer.php?u=https%3A%2F%2Fbuild.prestashop-project.org%2Fnews%2F2026%2Fprestashop-year-in-review-2026%2F" rel="nofollow" target="_blank" title="Share on Facebook">
+    <i class="icon-facebook-alt"></i>
+</a>
+
+          </aside>
+
+        </div>
+
+        <div class="col-md-10">
+
+          <article class="post-content">
+
+              <p>A year ago, we closed 2025 with PrestaShop 9 freshly released and the promise of a busy 2026. The promise was kept. This year we shipped <strong>two minor versions</strong>, made <strong>Hummingbird 2</strong> the default theme, brought <strong>One Page Checkout</strong>, <strong>Extra Properties</strong> and an <strong>AI assistant</strong> into the core, and met more than 500 of you in Lyon for the very first <strong>PS Summit</strong>.</p>
+<p>Let&rsquo;s take a month-by-month look at the milestones that shaped 2026.</p>
+<nav class="table-of-contents" role="navigation">
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#january-prestashop-91-enters-beta">January: PrestaShop 9.1 enters beta</a></li>
+        <li><a href="#february-maintenance-and-a-theme-guide">February: maintenance and a theme guide</a></li>
+        <li><a href="#march-prestashop-91-is-here">March: PrestaShop 9.1 is here</a></li>
+        <li><a href="#april-a-critical-fix-and-a-heads-down-month">April: a critical fix and a heads-down month</a></li>
+        <li><a href="#may-teaching-ai-to-speak-prestashop">May: teaching AI to speak PrestaShop</a></li>
+        <li><a href="#june-security-an-award-and-a-figma-file">June: security, an award, and a Figma file</a></li>
+        <li><a href="#july-prestashop-92-beta">July: PrestaShop 9.2 Beta</a></li>
+        <li><a href="#august-closing-the-91-line">August: closing the 9.1 line</a></li>
+        <li><a href="#september-prestashop-92-is-here">September: PrestaShop 9.2 is here</a></li>
+        <li><a href="#october-consolidation-and-a-php-alert">October: consolidation and a PHP alert</a></li>
+        <li><a href="#november-ps-summit-in-lyon">November: PS Summit in Lyon</a></li>
+        <li><a href="#december-ai-that-reads-the-docs-and-a-critical-fix">December: AI that reads the docs, and a critical fix</a></li>
+        <li><a href="#2026-in-numbers">2026 in numbers</a></li>
+        <li><a href="#thank-you">Thank you!</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</nav>
+
+<h2 id="january-prestashop-91-enters-beta">January: PrestaShop 9.1 enters beta</h2>
+<p>The year started with the <a href="/news/2026/prestashop-9-1-beta1/">PrestaShop 9.1 Beta</a>, the first chance to try three big changes: Hummingbird 2 as the new default theme, multi-carrier shipping, and a redesigned discount system.</p>
+<p>To explain the two features in depth, we published <a href="/news/2026/improved-discounts-system/">Improved Discounts System in PrestaShop 9.1</a> and <a href="/news/2026/introducing-shipments/">Introducing Shipments</a>, which moves the center of gravity of order management from the carrier to the shipment.</p>
+<p>We also started a blog series on the filmed sessions of the <a href="/news/2026/prestashop-developer-conference-2025-keynote-sessions/">PrestaShop Developer Conference 2025</a>: <a href="/news/2026/developer-conference-2025-filmed-modern-development-architecture/">modern development and architecture</a>, <a href="/news/2026/developer-conference-2025-film-ai-productivity/">AI and productivity</a>, and <a href="/news/2026/prestashop-developer-conference-2025-developer-enablement-and-growth/">developer enablement and growth</a>.</p>
+<h2 id="february-maintenance-and-a-theme-guide">February: maintenance and a theme guide</h2>
+<p>February opened with two maintenance releases, <a href="/news/2026/prestashop-9-0-3-maintenance-release/">PrestaShop 9.0.3</a> and <a href="/news/2026/prestashop-8-2-4-maintenance-release/">8.2.4</a>, and the last episode of the DevCon series, on <a href="/news/2026/prestashop-developer-conference-2025-filmed-community-security/">community and security</a>.</p>
+<p>Behind the scenes, we <a href="/news/2026/cleaning-old-branches/">cleaned up old branches</a> in the main repository, and the theme team published <a href="/news/2026/hummingbird-v2-architecture-best-practices-contribution/">Hummingbird v2: Architecture, Best Practices, and Contribution Guide</a>, the reference for anyone building on the new default theme.</p>
+<h2 id="march-prestashop-91-is-here">March: PrestaShop 9.1 is here</h2>
+<p>March was the busiest month of the first half of the year, with 372 pull requests merged across the project.</p>
+<p><img src="/assets/images/2026/03/PrestaShop-91-2000x553.png" alt="PrestaShop 9.1"></p>
+<p>After a <a href="/news/2026/prestashop-9-1-rc1/">Release Candidate</a> on March 5, <a href="/news/2026/prestashop-9-1-0-available/">PrestaShop 9.1</a> was released on March 23. Its headline is <strong>Hummingbird 2.0</strong>, the new default front office theme: modern, fast, and built with European Accessibility Act compliance in mind. It also introduced multi-carrier shipping and the improved discounts as experimental features, PHP 8.5 support, new CLI commands and new hooks. On the same day, <a href="/news/2026/prestashop-8-2-5-maintenance-release/">8.2.5</a> shipped for the 8.2 branch.</p>
+<p>A few other highlights of the month:</p>
+<ul>
+<li>On March 12, developers from across PrestaShop&rsquo;s tech teams held an <a href="/news/2026/ai-powered-api-hackathon-14-endpoints-one-day/">AI-powered hackathon</a> and created <strong>14+ Admin API endpoints in a single day</strong>, plus a reusable Claude Code skill to create endpoints faster.</li>
+<li>We introduced the <a href="/news/2026/discover-example-modules/">example-modules repository</a>, more than 20 small modules that each show one technique in working code.</li>
+<li>The <a href="https://github.com/PrestaShop/autoupgrade">Update Assistant</a> shipped <a href="https://github.com/PrestaShop/autoupgrade/releases/tag/v7.6.0">version 7.6.0</a>, with module compatibility checks.</li>
+<li>We announced the <a href="/news/2026/sunsetting-translations-for-legacy-prestashop-versions/">retirement of the legacy translation platform</a> for PrestaShop 1.6 and older, on April 1.</li>
+</ul>
+<p>On March 26, Friends of Presta gathered the community in Issy-les-Moulineaux for the first <a href="/news/2026/ecommerce-open-source-summit-2026-wrapup/">Ecommerce Open Source Summit (EO2S)</a>, the new name of FOP Days, with a wider scope.</p>
+<p><img src="/assets/images/2026/03/MainRoomEO2S.jpg" alt="EO2S 2026 main room"></p>
+<p>And on March 31, the <a href="/news/2026/live-update-march-2026/">first Live Update of the year</a> was a special edition: <a href="https://www.linkedin.com/in/bitbager/">Mikołaj Król</a> (CEO), <a href="https://www.linkedin.com/in/damian-murawski/">Damian Murawski</a> (COO) and <a href="https://www.linkedin.com/in/olivierbinet/">Olivier Binet</a> answered community questions together for the first time since PrestaShop&rsquo;s acquisition, and we gave a first look at One Page Checkout.</p>
+<h2 id="april-a-critical-fix-and-a-heads-down-month">April: a critical fix and a heads-down month</h2>
+<p>On April 28, we released <a href="/news/2026/prestashop-9-1-1-security-release/">PrestaShop 9.1.1</a> and <a href="/news/2026/prestashop-8-2-6-security-release/">8.2.6</a> to fix a critical stored XSS vulnerability in the back office Customer Service view.</p>
+<p>The rest of April was heads-down work: One Page Checkout, the new pricing engine, and an AI pre-review workflow on pull requests all kept moving forward.</p>
+<h2 id="may-teaching-ai-to-speak-prestashop">May: teaching AI to speak PrestaShop</h2>
+<p>AI assistants are only as good as what they know about a project. In <a href="/news/2026/teaching-ai-to-speak-prestashop/">Teaching AI to speak PrestaShop</a>, we explained how <strong>Repository Intelligence</strong> makes the project&rsquo;s conventions readable by every AI tool, so that they stop suggesting patterns from PrestaShop 1.7.</p>
+<p>We were also interviewed by the OSPO Alliance about how we <a href="/news/2026/prestashop-ospo-alliance-turning-community-energy-into-impact/">turn community energy into impact</a>, through Calls for Contributions and the Wall of Fame.</p>
+<p>On the release side, <a href="/news/2026/prestashop-9-1-2-maintenance-release/">PrestaShop 9.1.2</a> was the first regular maintenance release of the 9.1 branch, quickly followed by <a href="/news/2026/prestashop-9-1-3-maintenance-release/">9.1.3</a> for the upstream Symfony and Twig security releases.</p>
+<p>And at the end of the month, we opened the <a href="/news/2026/ps-summit-2026-call-for-papers-open/">Call for Papers for PS Summit 2026</a>.</p>
+<h2 id="june-security-an-award-and-a-figma-file">June: security, an award, and a Figma file</h2>
+<p>In early June, we published a <a href="/news/2026/security-update-faceted-search-module-ps-facetedsearch/">security update for the Faceted Search module</a> (v4.0.4), and released <a href="/news/2026/prestashop-9-1-4-and-8-2-7-available/">PrestaShop 9.1.4 and 8.2.7</a> so that new installations ship with the patched module.</p>
+<p>At the same time, we were in Paris-Châtillon for <a href="/news/2026/ow2con26-open-source-conversations-prestashop/">OW2con'26</a> as Gold Sponsor, where PrestaShop received an <strong>OW2 Best Project Award</strong> in the community category.</p>
+<p><img src="/assets/images/2026/06/OW2Con26Award.jpeg" alt="PrestaShop receives the OW2 Best Project Award"></p>
+<p>To close the month, Hummingbird v2 got its <a href="/news/2026/hummingbird-official-figma-file/">official public Figma file</a>, with components, tokens and layouts for designers and theme developers.</p>
+<h2 id="july-prestashop-92-beta">July: PrestaShop 9.2 Beta</h2>
+<p>July had a clear arc: registrations for <a href="/news/2026/ps-summit-2026-lyon-registrations-call-for-papers-workshops/">PS Summit in Lyon</a> opened on July 2, <a href="/news/2026/prestashop-9-2-feature-freeze/">PrestaShop 9.2 entered feature freeze</a> on July 9, and the <a href="/news/2026/prestashop-9-2-beta1/">9.2 Beta</a> arrived on July 22.</p>
+<p>The beta came with three of the most requested features of recent years, each with its own article:</p>
+<ul>
+<li><a href="/news/2026/introducing-one-page-checkout/">One Page Checkout</a>, the native <code>ps_onepagecheckout</code> module that brings the whole checkout onto a single page.</li>
+<li><a href="/news/2026/extra-properties-custom-data-fields/">Extra Properties</a>, a native way to attach custom data fields to any entity, with multistore, multilang, Back Office, Front Office and Admin API support, and no overrides.</li>
+<li><strong>Ask AI</strong>, a conversational assistant right inside the back office.</li>
+</ul>
+<p><img src="/assets/images/2026/07/OPC1.png" alt="One Page Checkout"></p>
+<p>With 434 pull requests merged, July was the most active month of the year. A big part of it was a maintenance sweep across the native modules led by <a href="https://github.com/Progi1984">@Progi1984</a>, adding PrestaShop 9.2 support and extending PHP compatibility from 7.2 to 8.5.</p>
+<h2 id="august-closing-the-91-line">August: closing the 9.1 line</h2>
+<p>August is traditionally quieter, but not empty. On August 18, <a href="/news/2026/prestashop-9-1-5-security-release/">PrestaShop 9.1.5</a> and <a href="/news/2026/prestashop-8-2-8-security-release/">8.2.8</a> fixed five vulnerabilities reported through coordinated disclosure. 9.1.5 also brought around a hundred bug fixes and closed the 9.1.x line before 9.2.</p>
+<h2 id="september-prestashop-92-is-here">September: PrestaShop 9.2 is here</h2>
+<p>In the space of nine days, we published the <a href="/news/2026/prestashop-9-2-rc1/">9.2 Release Candidate</a> and then, on September 30, <a href="/news/2026/prestashop-9-2-0-available/">PrestaShop 9.2</a>.</p>
+<p><img src="/assets/images/2026/09/1534x434_9.2.png" alt="PrestaShop 9.2"></p>
+<p>PrestaShop 9.2 brings One Page Checkout, Ask AI (powered by the PrestaShop MCP Server, with the AI provider of your choice) and Extra Properties into the stable release. It also ships PrestaShop Automation with Klaviyo in the Classic edition, Hummingbird 2.1.2, and another batch of back office pages migrated to Symfony: Countries, Merchandise Return, Hook a module, Quick Access, Email body translations and Tax rules.</p>
+<h2 id="october-consolidation-and-a-php-alert">October: consolidation and a PHP alert</h2>
+<p>With 9.2 out of the door, October was a month of consolidation. The Admin API took a big step towards maturity: its conventions were written down in an ADR, every endpoint now requires a scope, and the missing Product endpoints were added. The core and <code>ps_apiresources</code> repositories also started shipping AI context files, so that AI assistants contributing to the codebase follow the same rules as the maintainers.</p>
+<p>We also welcomed a new project committer: Benjamin Bendaoui (<a href="https://github.com/LameuleFR">@LameuleFR</a>), after a series of performance improvements in the core and the faceted search.</p>
+<p>On October 21, two critical vulnerabilities were fixed in PHP itself. We published <a href="/news/2026/php-security-updates-october-2026/">what PrestaShop users need to know</a> the same day, with the PHP versions to update to.</p>
+<h2 id="november-ps-summit-in-lyon">November: PS Summit in Lyon</h2>
+<p>November started with <a href="/news/2026/prestashop-9-2-1-security-release/">PrestaShop 9.2.1</a> and <a href="/news/2026/prestashop-8-2-9-security-release/">8.2.9</a>, two security releases fixing vulnerabilities reported through coordinated disclosure. A few weeks later, we followed up with a <a href="/news/2026/security-hygiene-for-prestashop-stores/">security hygiene checklist</a> to protect everything around the store: WAF, Back Office lockdown, database isolation, backups and more.</p>
+<p><img src="/assets/images/2026/12/ps-summit-wrap-up-keynote.jpg" alt="PS Summit 2026 opening keynote"></p>
+<p>On November 4 and 5, more than 500 developers, agencies, partners and merchants met at the Centre de Congrès de Lyon for the first <strong>PS Summit powered by PrestaShop &amp; Sylius</strong>. The opening keynote by Mikołaj Król came with several announcements, including <strong>PrestaShop Payments</strong>, a payment solution designed by PrestaShop and built on PayPal&rsquo;s infrastructure, coming to all merchants in early 2027, a new telemetry project to replace CloudSync, and a PrestaShop 10 that will be designed together with the developer community, starting with AI-powered upgrade tools. Relive the two days in our <a href="/news/2026/ps-summit-2026-lyon-wrap-up/">PS Summit wrap-up</a>.</p>
+<p>The main stage also hosted the <a href="/news/2026/ps-summit-2026-prestashop-community-awards/">first PrestaShop Community Awards</a>, to thank the contributors, agencies, partners and advocates who stood out this year.</p>
+<h2 id="december-ai-that-reads-the-docs-and-a-critical-fix">December: AI that reads the docs, and a critical fix</h2>
+<p>December opened with the <a href="/news/2026/devdocs-mcp-server/">DevDocs MCP server</a>: add it to your AI assistant once, and it can search and read the official PrestaShop 9 documentation instead of guessing.</p>
+<p>On December 17, we released <a href="/news/2026/prestashop-9-2-2-maintenance-release/">PrestaShop 9.2.2</a>, the first regular maintenance release of the 9.2 branch, with nearly two hundred merged pull requests and <strong>one critical security fix</strong> for shops running with debug mode enabled. For the first time, we <a href="/news/2026/prestashop-9-2-2-upcoming-security-release/">announced the critical fix a few days in advance</a>, so that merchants and agencies could plan the update.</p>
+<p>On <code>develop</code>, PrestaShop 9.3 keeps taking shape, with more pages migrated to Symfony and PHP 8.6 support.</p>
+<h2 id="2026-in-numbers">2026 in numbers</h2>
+<ul>
+<li><strong>2 minor versions</strong>: <a href="/news/2026/prestashop-9-1-0-available/">PrestaShop 9.1</a> and <a href="/news/2026/prestashop-9-2-0-available/">PrestaShop 9.2</a>.</li>
+<li><strong>14 patch releases</strong>: 9.0.3, 9.1.1 to 9.1.5, 9.2.1 and 9.2.2 on the 9 branch, and 8.2.4 to 8.2.9 on the 8.2 branch.</li>
+<li><strong>3,251 pull requests merged</strong> across the project repositories from January to November.</li>
+<li><strong>133 contributors</strong> who had at least one pull request merged over the same period.</li>
+<li><strong>3 events</strong> where we met the community: EO2S in Paris, OW2con'26 in Paris-Châtillon, and PS Summit in Lyon.</li>
+</ul>
+<h2 id="thank-you">Thank you!</h2>
+<p>2026 has been the year PrestaShop 9 grew up. Hummingbird 2 became the default theme, One Page Checkout and Extra Properties answered requests that are years old, and AI moved from experiments to tools you can use every day: Ask AI in the back office, Repository Intelligence in the codebase, and the DevDocs MCP server in your editor.</p>
+<p>None of this would have been possible without you. Thank you to everyone who wrote code, reviewed pull requests, tested betas and release candidates, reported vulnerabilities responsibly, answered questions, or joined us in Paris and Lyon.</p>
+<p>2027 is already taking shape, with PrestaShop 9.3, PrestaShop Payments, and the first steps towards PrestaShop 10, built with the community. If you want to take part, join the conversation on <a href="https://www.prestashop-project.org/slack/">Slack</a> and <a href="https://github.com/PrestaShop/PrestaShop/discussions">GitHub Discussions</a>, or pick an issue and send your first pull request.</p>
+<p>Happy New Year from all of us at PrestaShop!</p>
+
+
+          </article>
+
+            
+
+
+              <div class="post-meta">
+    <div class="row">
+
+      <div class="col-md-4">
+        <ul class="details">
+          <li class="hidden-md hidden-lg">Dec 28, 2026</li>
+
+          
+            <li>
+              <i class="icon-tag"></i>
+              
+  <a class="label label-primary" href="/tag/community/">community</a>
+
+  <a class="label label-primary" href="/tag/news/">news</a>
+
+  <a class="label label-primary" href="/tag/year-in-review/">year-in-review</a>
+
+
+            </li>
+          
+
+        </ul>
+      </div>
+
+      
+          <div class="col-md-8">
+  <div class="author-details">
+
+    <div class="row">
+      <div class="col-md-11 col-md-offset-1">
+
+          
+              
+
+                <h5>About the author</h5>
+
+                
+    <h4>
+      <a href="https://build.prestashop-project.org/authors/marsaldev/">Marco Salvatore</a>
+      <span>Solution Engineer</span>
+    </h4>
+
+    
+
+
+
+
+
+
+              
+          
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<div class="newsletter-section">
+  <div class="newsletter-text">
+    <p>Want to stay up-to-date with the PrestaShop project and the technical development of PrestaShop?</p>
+  </div>
+
+  <div class="subscribe-btn-container">
+    <a id="subscribe-button" class="cta cta--pattern cta-dark"><span>Subscribe to our newsletter</span></a>
+  </div>
+
+  <div id="subscription-form" class="subscription-form">
+    <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script>
+    <script>
+      hbspt.forms.create({
+        region: "na1",
+        portalId: "4323170",
+        formId: "94e069e0-99ec-4c38-964a-82a27750044e"
+      });
+    </script>
+  </div>
+</div>
+
+<script>
+  document.getElementById('subscribe-button').addEventListener('click', function () {
+    var formDiv = document.getElementById('subscription-form');
+    formDiv.style.display = (formDiv.style.display === 'none' || formDiv.style.display === '') ? 'block' : 'none';
+  });
+</script>
+
+<style>
+  .newsletter-section {
+    border-top: 1px solid #e8e8e8;
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex; flex-direction: column;
+  }
+
+  .newsletter-text {
+    margin: auto;
+    max-width: 80%;
+    align-content: center;
+  }
+
+  .newsletter-text p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #595959;
+  }
+
+  .subscribe-btn-container {
+    margin-bottom: 20px;
+  }
+
+  #subscription-form {
+    display: none;
+    margin-top: 20px;
+    text-align: left;
+  }
+</style>
+      
+
+    </div>
+  </div>
+
+
+        </div>
+      </div>
+
+      <div class="row">
+  <div class="col-md-12">
+    <div id="disqus_thread"></div><div id="disqus_thread"></div>
+        <script type="application/javascript">
+          window.disqus_config = function () {
+              
+              
+              this.page.url = 'https:\/\/build.prestashop-project.org\/news\/2026\/prestashop-year-in-review-2026\/';
+          };
+          (function() {
+            if (["localhost", "127.0.0.1"].indexOf(window.location.hostname) != -1) {
+              document.getElementById('disqus_thread').innerHTML = 'Disqus comments not available by default when the website is previewed locally.';
+              return;
+            }
+            var d = document, s = d.createElement('script'); s.async = true;
+            s.src = '//' + "prestashopbuild" + '.disqus.com/embed.js';
+            s.setAttribute('data-timestamp', +new Date());
+            (d.head || d.body).appendChild(s);
+          })();
+        </script>
+        <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript></div>
+</div>
+
+    </div>
+
+      </div>
+    </div>
+
+    <footer class="site-footer">
+  <div class="container">
+
+    <div class="row footer-columns">
+      <div class="col-xs-12 col-md-3 footer-brand">
+        <a class="footer-logo" href="https://www.prestashop-project.org" target="_self" title="Create your online store with PrestaShop">
+          <img id="logo-dotcom" src="/assets/images/theme/2024-logo.svg" alt="Create your online store">
+        </a>
+        <p class="footer-tagline">Official PrestaShop project blog written by
+          <a href="/authors">its members and contributors</a>.
+        </p>
+      </div>
+
+      <div class="col-xs-12 col-md-8 col-md-offset-1">
+        <div class="row">
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">Start developing</h5>
+            <ul class="footer-links">
+              <li><a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Developer Documentation&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="https://github.com/PrestaShop/PrestaShop/releases" target="_blank" rel="noopener noreferrer">Download
+                  sources <svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="https://www.prestashop-project.org/slack/" target="_blank" rel="noopener noreferrer">Join Slack Community&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/howtos/">How-to Guides</a></li>
+              <li><a href="/tools/">Development Tools</a></li>
+            </ul>
+          </div>
+
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">Stay updated</h5>
+            <ul class="footer-links">
+              <li><a href="/tag/releases/">Latest Releases</a></li>
+              <li><a href="/tag/live-update/">Live Updates</a></li>
+              <li><a href="/tag/core-monthly/">Core Monthly</a></li>
+              <li><a href="https://www.youtube.com/@prestashopproject" target="_blank" rel="noopener noreferrer">YouTube Channel&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/tag/9.0/">PrestaShop 9.x</a></li>
+              <li><a href="/tag/8.2/">PrestaShop 8.x</a></li>
+            </ul>
+          </div>
+
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">Community</h5>
+            <ul class="footer-links">
+              <li><a href="https://github.com/PrestaShop/PrestaShop/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="https://www.prestashop-project.org/slack/" target="_blank" rel="noopener noreferrer">Slack Community&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="http://contributors.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Contributors&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/howtos/misc/contribute-to-prestashop/">Contributor's Guide</a></li>
+              <li><a href="http://translators.prestashop.com/" target="_blank" rel="noopener noreferrer">Translators&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/tag/event/">Events</a></li>
+            </ul>
+          </div>
+
+          <div class="col-xs-12 col-sm-6 footer-col">
+            <h5 class="footer-title">More</h5>
+            <ul class="footer-links">
+              <li><a href="https://devdocs.prestashop-project.org/" target="_blank" rel="noopener noreferrer">Docs&nbsp;<svg class="nav-external-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M10.5 1H15v4.5h-1.5V3.56L8.53 8.53l-1.06-1.06L12.44 2.5H10.5V1ZM2.5 3.5h5V5h-5v8h8v-5H12v5.5a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h.5Z"/></svg><span class="sr-only"> (external link)</span></a></li>
+              <li><a href="/about/">About us</a></li>
+              <li><a href="/newsletter/">Newsletter</a></li>
+              <li><a href="/contact/">Contact us</a></li>
+              <li><a href="/feed.xml">RSS</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row footer-bottom">
+      <div id="social-icons" class="col-sm-12">
+
+        
+
+        <a href="https://www.youtube.com/@prestashopproject/" title="YouTube channel">
+          <i class="icon-youtube-alt"></i>
+        </a>
+
+        
+
+        
+
+        
+
+        <a href="/feed.xml" title="RSS feed for this blog">
+          <i class="icon-rss"></i>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+<script type="text/javascript" src="/js/vendors/jquery-2.1.4.min.js"></script>
+<script type="text/javascript" src="/js/vendors/bootstrap.min.js"></script>
+
+<script type="text/javascript" src="/js/vendors/md5.js"></script>
+
+<script type="text/javascript" src="/js/app.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/autocomplete.js/0/autocomplete.min.js"></script>
+  <script type="text/javascript">
+
+    var client = algoliasearch("17LZR6CZEL", "79e7d4e77871f415092b78b82a66eaf0");
+    var index = client.initIndex('blog');
+
+    
+    autocomplete('#aa-search-input',
+      { hint: false, debug: false, autoselect: false, minLength: 4 }, {
+        source: autocomplete.sources.hits(index, {hitsPerPage: 6}),
+        
+        displayKey: 'name',
+        
+        templates: {
+          
+          suggestion: function(hit) {
+            var str =
+              '<a href="' + hit.url + '">' +
+              '<span class="hit-title"> ' + hit._highlightResult.title.value + '</span>' +
+              '</a>'
+            ;
+
+            return str;
+          },
+          
+          empty: function() {
+            return '<div class="empty-result">Sorry we couldn\'t find anything.</div>';
+          },
+          footer: function() {
+            return '<p class="algolia-credits">Powered by <img src="/assets/images/theme/algolia.jpg"></p>';
+          }
+        }
+      });
+  </script>
+
+
+
+    
+    <script>
+      window.axeptioSettings = {
+        userCookiesDomain: "prestashop-project.org",
+        clientId: "6859145f7baee141c249caa3",
+        cookiesVersion: "fr-eu-23-06-2025",
+        googleConsentMode: {
+          default: {
+            analytics_storage: "denied",
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            wait_for_update: 500
+          }
+        }
+      };
+      (function(d, s) {
+        var t = d.getElementsByTagName(s)[0], e = d.createElement(s);
+        e.async = true; e.src = "//static.axept.io/sdk.js";
+        t.parentNode.insertBefore(e, t);
+      })(document, "script");
+    </script>
+    
+  </body>
+</html>

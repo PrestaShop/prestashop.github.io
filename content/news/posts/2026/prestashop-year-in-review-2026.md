@@ -5,8 +5,9 @@ subtitle: "Two minor releases, a new default theme, AI in the back office, and o
 date: 2026-12-28
 authors: [ marsaldev ]
 icon: icon-calendar
-opengraph_image: /assets/images/theme/banner-ps-project.png
-twitter_image: /assets/images/theme/banner-ps-project.png
+image: /assets/images/2026/12/year-in-review-2026_1534x424.png
+opengraph_image: /assets/images/2026/12/year-in-review-2026_1200x628.png
+twitter_image: /assets/images/2026/12/year-in-review-2026_1024x512.png
 tags: [community, news, year-in-review]
 ---
 
